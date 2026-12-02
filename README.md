@@ -2,9 +2,11 @@
 
 PassIQ reconstructs the visible passing options around historical StatsBomb 360 events, scores them with transparent models, and presents the chosen action alongside *model-estimated* alternatives. It does not claim that an alternative pass would have succeeded or changed the match.
 
-## Phase 0–3 status
+## Phase 0–6 status
 
-This repository contains the scoped 2022 FIFA World Cup pipeline for source retrieval, immutable raw-file manifests, normalization to Parquet, dbt/DuckDB candidate marts, and first-release xPass/xT scoring. The selected initial proof-of-concept event comes from the Argentina–France final (`3869685`). Source files are fetched only from the commit pinned in `manifests/source_data.json`.
+This repository contains the scoped 2022 FIFA World Cup pipeline from source retrieval through an interactive decision product and audited tactical clips. It includes immutable raw-file manifests, normalization to Parquet, dbt/DuckDB candidate marts, calibrated xPass and xT models, sensitivity-tested decision rankings, a Streamlit Decision Room, and reproducible PNG/SVG/MP4/GIF outputs. Source files are fetched only from the commit pinned in `manifests/source_data.json`.
+
+The selected flagship decision is Jack Grealish's completed pass to Callum Wilson at 93:19 in Wales–England (`cc31d4b4-80a2-4914-9dc4-bc618f6efc66`). The recorded option is confidently associated with a visible teammate and ranks second under the high-threat method; the leading anonymous alternative remains stable under the prespecified sensitivity test. This is a model comparison, not a claim that the alternative would have succeeded or changed the match.
 
 ## Quick start
 
@@ -16,6 +18,10 @@ uv run passiq qa
 uv run passiq preview-pitch --output reports/phase1_preview.png
 uv run dbt build --project-dir dbt_passiq --profiles-dir dbt_passiq
 uv run passiq phase2-visuals --output-dir reports/phase2
+uv run passiq train-models
+uv run passiq rank-decisions
+uv run passiq render-audit --limit 20 --output-dir reports/phase4
+uv run passiq render-clip --event-id cc31d4b4-80a2-4914-9dc4-bc618f6efc66 --output-dir reports/media
 uv run pytest
 ```
 
@@ -35,6 +41,13 @@ StatsBomb Open Data is the source. The code does not redistribute raw match data
 | `passiq preview-pitch` | render a source-grounded freeze-frame PNG |
 | `dbt build --project-dir dbt_passiq --profiles-dir dbt_passiq` | materialize and test Gold marts |
 | `passiq phase2-visuals` | render network, candidate-geometry, and pre-model zone figures |
+| `passiq train-models` | train and evaluate the first-release xPass and xT models |
+| `passiq rank-decisions` | rank visible alternatives and run sensitivity analysis |
+| `passiq render-audit` | export reviewable decision scenes and provenance sidecars |
+| `passiq render-clip` | export an audited H.264 MP4, GIF preview, and render manifest |
+| `streamlit run app/Home.py` | launch the interactive Decision Room |
 
 The `Makefile` preserves the planned command contract for environments with GNU Make.
+
+See the [reviewer release checklist](docs/reviewer_release_checklist.md) for the selected flagship decision and the remaining Phase 7–8 portfolio outputs.
 
