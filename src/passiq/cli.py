@@ -7,7 +7,9 @@ from pathlib import Path
 from passiq.ingest.normalize import normalize_profile
 from passiq.ingest.source import fetch_profile
 from passiq.models.training import train_and_score
+from passiq.quality.artifacts import verify_artifacts
 from passiq.quality.qa import build_qa_summary
+from passiq.reproducibility import reproduce_fixture
 from passiq.scoring.rankings import rank_decisions
 from passiq.visuals.animations import render_decision_clip
 from passiq.visuals.decisions import render_audit, render_decision, scene_for_event
@@ -31,6 +33,11 @@ def main() -> None:
     phase2_visuals.add_argument("--output-dir", type=Path, default=Path("reports/phase2"))
     commands.add_parser("train-models")
     commands.add_parser("rank-decisions")
+    verify = commands.add_parser("verify-artifacts")
+    verify.add_argument("--root", type=Path)
+    verify.add_argument("--require-media", action="store_true")
+    fixture = commands.add_parser("reproduce-fixture")
+    fixture.add_argument("--output-root", type=Path, default=Path(".run/fixture"))
     decision = commands.add_parser("render-decision")
     decision.add_argument("--event-id", required=True)
     decision.add_argument("--output", type=Path, required=True)
@@ -57,6 +64,10 @@ def main() -> None:
         print(json.dumps(train_and_score(), indent=2))
     elif args.command == "rank-decisions":
         print(json.dumps(rank_decisions(), indent=2))
+    elif args.command == "verify-artifacts":
+        print(json.dumps(verify_artifacts(args.root, require_media=args.require_media), indent=2))
+    elif args.command == "reproduce-fixture":
+        print(json.dumps(reproduce_fixture(Path.cwd(), args.output_root), indent=2))
     elif args.command == "render-decision":
         print(json.dumps(render_decision(scene_for_event(args.event_id), args.output), indent=2))
     elif args.command == "render-audit":

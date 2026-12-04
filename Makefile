@@ -1,4 +1,4 @@
-.PHONY: setup data transform dbt train score rank phase4-audit render-clip demo qa preview phase2-visuals test
+.PHONY: setup data transform dbt train score rank phase4-audit render-clip demo qa preview phase2-visuals lint unit integration reproduce-fixture verify clean-copy docker-build ci test
 
 setup:
 	uv sync --extra dev
@@ -39,5 +39,28 @@ phase2-visuals:
 	uv run passiq phase2-visuals --output-dir reports/phase2
 
 test:
-	uv run pytest
+	uv run --locked pytest
+
+lint:
+	uv run --locked ruff check .
+
+unit:
+	uv run --locked pytest -m "not integration"
+
+reproduce-fixture:
+	uv run --locked passiq reproduce-fixture --output-root .run/fixture
+
+integration: reproduce-fixture
+	PASSIQ_PROJECT_ROOT=.run/fixture uv run --locked pytest -m integration
+
+verify:
+	uv run --locked passiq verify-artifacts --root . --require-media
+
+clean-copy:
+	uv run --locked python scripts/validate_clean_copy.py
+
+docker-build: reproduce-fixture
+	docker build --build-arg PASSIQ_ARTIFACT_ROOT=.run/fixture -t passiq:local .
+
+ci: lint unit reproduce-fixture integration clean-copy
 

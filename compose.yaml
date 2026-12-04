@@ -1,0 +1,15 @@
+services:
+  passiq:
+    build:
+      context: .
+      args:
+        PASSIQ_ARTIFACT_ROOT: ${PASSIQ_ARTIFACT_ROOT:-.run/fixture}
+    ports:
+      - "8501:8501"
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /app/reports/dashboard_cache:uid=10001,gid=10001
+      - /app/reports/media:uid=10001,gid=10001
+    security_opt:
+      - no-new-privileges:true

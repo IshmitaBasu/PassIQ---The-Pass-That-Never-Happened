@@ -35,6 +35,7 @@ packages = ["src/passiq"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
+markers = ["integration: requires a reproduced fixture or release artifact bundle"]
 
 [tool.ruff]
 line-length = 100

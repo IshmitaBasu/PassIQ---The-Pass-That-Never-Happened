@@ -1,0 +1,75 @@
+name: PassIQ CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install uv and Python
+        uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+        with:
+          version: "0.13.12"
+          python-version: "3.11"
+          enable-cache: true
+
+      - name: Install locked dependencies
+        run: uv sync --locked --extra dev
+
+      - name: Lint
+        run: uv run --locked ruff check .
+
+      - name: Run isolated unit tests
+        run: uv run --locked pytest -m "not integration"
+
+      - name: Reproduce the deterministic fixture release
+        run: uv run --locked passiq reproduce-fixture --output-root .run/fixture
+
+      - name: Run application and artifact integration tests
+        env:
+          PASSIQ_PROJECT_ROOT: .run/fixture
+        run: uv run --locked pytest -m integration
+
+      - name: Validate from a clean working copy
+        run: uv run --locked python scripts/validate_clean_copy.py
+
+      - name: Build deployment image
+        run: docker build --build-arg PASSIQ_ARTIFACT_ROOT=.run/fixture -t passiq:ci .
+
+      - name: Smoke-test deployment health
+        run: |
+          container_id=$(docker run --detach --publish 8501:8501 passiq:ci)
+          trap 'docker logs "$container_id"; docker rm --force "$container_id"' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://localhost:8501/_stcore/health; then
+              exit 0
+            fi
+            sleep 2
+          done
+          exit 1
+
+      - name: Upload fixture release evidence
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: passiq-fixture-release-evidence
+          path: |
+            .run/fixture/reports/fixture_reproduction.json
+            .run/fixture/reports/smoke/decision.png
+            .run/fixture/reports/media/*.render_manifest.json
+          if-no-files-found: warn
+          retention-days: 14
