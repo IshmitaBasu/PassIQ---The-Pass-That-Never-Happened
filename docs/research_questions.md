@@ -25,3 +25,7 @@ The observed action is factual. Completion estimates, xT values, frontiers, and 
 
 The MVP is normalization, visible-option geometry, xPass/xT baselines, transparent ranking, a decision-pitch PNG/SVG, and one freeze-frame-based tactical clip. Transition-risk modeling, live ingestion, FastAPI, and continuous player tracking are outside this phase.
 
+## Planned Phase 9 extension
+
+After the Phase 8 reviewer package, Phase 9 will test whether leakage-safe, shrinkage-based player estimates improve the calibrated probability that the team in possession scores before the possession ends. Named-player adjustments are limited to verified identities; anonymous hypothetical receivers retain team/position priors or the context-only estimate. See the [Phase 9 scope](phase9_player_skill.md) for the feasibility gate, evaluation policy, deliverables, and non-goals.
+

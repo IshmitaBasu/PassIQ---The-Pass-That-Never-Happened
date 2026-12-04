@@ -53,5 +53,9 @@ StatsBomb Open Data is the source. The code does not redistribute raw match data
 
 The `Makefile` preserves the planned command contract for environments with GNU Make.
 
-See the [reviewer release checklist](docs/reviewer_release_checklist.md) for the selected flagship decision and the remaining Phase 7–8 portfolio outputs.
+See the [reviewer release checklist](docs/reviewer_release_checklist.md) for the selected flagship decision and the remaining Phase 8 portfolio outputs.
+
+## Roadmap
+
+Phase 8 packages the verified system as a reviewer-facing case study, hosted demo, findings, and media showcase. After that release is complete, the planned [Phase 9 player-skill extension](docs/phase9_player_skill.md) will test whether leakage-safe passer, receiver, progression, and finishing estimates improve downstream goal-probability calibration. It preserves anonymous-player fallbacks and does not make causal claims about unattempted passes.
 
