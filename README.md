@@ -1,10 +1,14 @@
 # PassIQ — The Pass That Never Happened
 
+[![PassIQ CI](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/actions/workflows/ci.yml)
+
 PassIQ reconstructs the visible passing options around historical StatsBomb 360 events, scores them with transparent models, and presents the chosen action alongside *model-estimated* alternatives. It does not claim that an alternative pass would have succeeded or changed the match.
 
-## Phase 0–6 status
+## Phase 0–7 status
 
-This repository contains the scoped 2022 FIFA World Cup pipeline from source retrieval through an interactive decision product and audited tactical clips. It includes immutable raw-file manifests, normalization to Parquet, dbt/DuckDB candidate marts, calibrated xPass and xT models, sensitivity-tested decision rankings, a Streamlit Decision Room, and reproducible PNG/SVG/MP4/GIF outputs. Source files are fetched only from the commit pinned in `manifests/source_data.json`.
+This repository contains the scoped 2022 FIFA World Cup pipeline from source retrieval through an interactive decision product, audited tactical clips, and a verified release gate. It includes immutable raw-file manifests, normalization to Parquet, dbt/DuckDB candidate marts, calibrated xPass and xT models, sensitivity-tested decision rankings, a Streamlit Decision Room, reproducible PNG/SVG/MP4/GIF outputs, deterministic fixture reproduction, artifact verification, clean-copy validation, and a smoke-tested Docker image. Source files are fetched only from the commit pinned in `manifests/source_data.json`.
+
+Phase 7's engineering gate passed on GitHub Actions for commit [`fe4f2c3`](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/commit/fe4f2c3d2b179f947fedac4fee5446e280eb35c7) on 4 December 2026. The [successful run](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/actions/runs/47349846396) completed linting, unit and integration tests, deterministic fixture reproduction, clean-copy validation, Docker build, and the container health check in 2 minutes 10 seconds. Publishing the Decision Room to a permanent public URL remains part of the reviewer-facing release package.
 
 The selected flagship decision is Jack Grealish's completed pass to Callum Wilson at 93:19 in Wales–England (`cc31d4b4-80a2-4914-9dc4-bc618f6efc66`). The recorded option is confidently associated with a visible teammate and ranks second under the high-threat method; the leading anonymous alternative remains stable under the prespecified sensitivity test. This is a model comparison, not a claim that the alternative would have succeeded or changed the match.
 

@@ -39,9 +39,9 @@ The alternative receiver remains anonymous because the open 360 frame does not p
 
 ## Engineering and reproducibility
 
-- [ ] CI passes lint, unit tests, fixture ingestion, dbt build, small-fixture training, render smoke tests, and app startup.
-- [ ] A clean clone can reproduce the small fixture workflow with one documented command.
-- [ ] Docker or an equivalent pinned runtime reproduces the application environment.
+- [x] CI passes lint, unit tests, fixture ingestion, dbt build, small-fixture training, render smoke tests, and app startup ([verified run](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/actions/runs/47349846396), commit `fe4f2c3`).
+- [x] A clean clone can reproduce the small fixture workflow with one documented command (`uv run --locked python scripts/validate_clean_copy.py`).
+- [x] Docker or an equivalent pinned runtime reproduces the application environment; CI builds the image and verifies Streamlit's health endpoint.
 - [ ] Published demo/model/media artifacts have checksums and documented retrieval rules.
 - [ ] The hosted application loads a real decision and supports PNG, SVG, GIF, and MP4 downloads.
 

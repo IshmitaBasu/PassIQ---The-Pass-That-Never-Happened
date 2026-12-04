@@ -2,6 +2,12 @@
 
 Phase 7 provides a release gate that can run without the full World Cup dataset. A deterministic six-match fixture exercises normalization, dbt models and tests, model training and calibration, decision ranking, PNG rendering, MP4/GIF rendering, artifact checksums, and the Streamlit application.
 
+## Verified release evidence
+
+The first hosted release gate passed for commit [`fe4f2c3`](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/commit/fe4f2c3d2b179f947fedac4fee5446e280eb35c7) on 4 December 2026. [GitHub Actions run 47349846396](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/actions/runs/47349846396) completed successfully in 2 minutes 10 seconds. It verified the locked environment, linting, isolated unit tests, deterministic fixture pipeline, application and artifact integration tests, clean-copy reproduction, Docker build, and live container health endpoint. The workflow retains its fixture report, smoke PNG, and media manifest for 14 days.
+
+This evidence closes the reproducible engineering gate. A permanent public deployment is still required before the hosted-demo items in the reviewer checklist can be marked complete.
+
 ## Local release gate
 
 ```powershell
