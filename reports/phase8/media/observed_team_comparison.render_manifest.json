@@ -1,0 +1,93 @@
+{
+  "template": "observed_team_comparison",
+  "renderer_version": "phase8-v1",
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "selection": "12 teams with the most recorded pass attempts",
+  "teams": [
+    {
+      "team": "Morocco",
+      "attempts": 2865,
+      "completed": 2292,
+      "completion_rate": 0.8
+    },
+    {
+      "team": "South Korea",
+      "attempts": 2011,
+      "completed": 1635,
+      "completion_rate": 0.8130283441074092
+    },
+    {
+      "team": "Switzerland",
+      "attempts": 2035,
+      "completed": 1673,
+      "completion_rate": 0.8221130221130221
+    },
+    {
+      "team": "United States",
+      "attempts": 2201,
+      "completed": 1822,
+      "completion_rate": 0.8278055429350295
+    },
+    {
+      "team": "Netherlands",
+      "attempts": 3005,
+      "completed": 2501,
+      "completion_rate": 0.8322795341098169
+    },
+    {
+      "team": "France",
+      "attempts": 3926,
+      "completed": 3291,
+      "completion_rate": 0.8382577687213448
+    },
+    {
+      "team": "Croatia",
+      "attempts": 4511,
+      "completed": 3796,
+      "completion_rate": 0.8414985590778098
+    },
+    {
+      "team": "Portugal",
+      "attempts": 3129,
+      "completed": 2655,
+      "completion_rate": 0.8485139022051774
+    },
+    {
+      "team": "Argentina",
+      "attempts": 4615,
+      "completed": 3939,
+      "completion_rate": 0.8535211267605634
+    },
+    {
+      "team": "England",
+      "attempts": 3238,
+      "completed": 2800,
+      "completion_rate": 0.8647313156269302
+    },
+    {
+      "team": "Brazil",
+      "attempts": 3196,
+      "completed": 2776,
+      "completion_rate": 0.8685857321652065
+    },
+    {
+      "team": "Spain",
+      "attempts": 3914,
+      "completed": 3540,
+      "completion_rate": 0.9044455799693408
+    }
+  ],
+  "fps": 12,
+  "duration_seconds": 12,
+  "notice": "Descriptive recorded-event aggregate; not a player-skill or causal ranking.",
+  "outputs": [
+    {
+      "path": "reports/phase8/media/observed_team_comparison.mp4",
+      "sha256": "7e45161917b0391f1f132383de072343f759825a1366e99dd9c929801abf2793"
+    },
+    {
+      "path": "reports/phase8/media/observed_team_comparison.gif",
+      "sha256": "47413fb57c1f1dbbe3fd9c8276db0b5ed81547bee556e34726a8c37e10e4eb0e"
+    }
+  ]
+}

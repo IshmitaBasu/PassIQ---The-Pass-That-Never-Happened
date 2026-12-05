@@ -1,6 +1,6 @@
 # Phase 3 model release
 
-The first release uses a transparent logistic-regression xPass baseline and a training-match-only 12×8 xT grid. Match IDs are split before fitting: 42 training matches, 10 validation matches, and 10 held-out test matches. Missing 360-derived features are median-imputed with missingness indicators; they never receive inferred player identities.
+The first release uses a transparent logistic-regression xPass baseline and a training-match-only 12×8 xT grid. Match IDs are split before fitting: 44 training matches, 10 validation matches, and 10 held-out test matches. Missing 360-derived features are median-imputed with missingness indicators; they never receive inferred player identities.
 
 Probability calibration uses isotonic regression fitted only on validation-match predictions. The test set is not used to fit either the xPass estimator, xT grid, or calibrator.
 

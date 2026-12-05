@@ -1,0 +1,116 @@
+{
+  "scope": {
+    "matches": 64,
+    "recorded_passes": 68515,
+    "ranked_events": 57330,
+    "candidate_options": 375508
+  },
+  "coverage": {
+    "numerator_ranked_events": 57330,
+    "denominator_recorded_passes": 68515,
+    "rate": 0.8367510764066263,
+    "wilson_95pct": [
+      0.8339647161098522,
+      0.8394996759092912
+    ]
+  },
+  "reliable_recorded_association": {
+    "numerator": 7085,
+    "denominator": 57330,
+    "rate": 0.1235827664399093,
+    "wilson_95pct": [
+      0.12091394820497284,
+      0.12630202763851578
+    ]
+  },
+  "sensitivity_stability": {
+    "stable": 36972,
+    "inconclusive": 20358,
+    "denominator": 57330,
+    "stable_rate": 0.6448979591836734,
+    "wilson_95pct": [
+      0.6409710664536482,
+      0.6488054344114186
+    ]
+  },
+  "recorded_pass_ranked_first": {
+    "numerator": 1288,
+    "denominator_reliably_matched": 7085,
+    "rate": 0.18179251940719832,
+    "wilson_95pct": [
+      0.1729851301815779,
+      0.19094479597165992
+    ]
+  },
+  "candidate_options_per_event": {
+    "median": 7.0,
+    "q1": 5.0,
+    "q3": 8.0
+  },
+  "held_out_xpass": {
+    "test": {
+      "brier": 0.11473881834088685,
+      "log_loss": 0.3638316923437524,
+      "roc_auc": 0.813495135657895,
+      "calibration_error": 0.011016187037156861
+    },
+    "test_brier_95pct_match_bootstrap": [
+      0.1045856559118496,
+      0.12323799734293656
+    ],
+    "rows": {
+      "train": 42273,
+      "validation": 10111,
+      "test": 9868,
+      "candidate_scores": 375508
+    },
+    "model_version": "67758888b57e"
+  },
+  "model_evidence": {
+    "constant_rate_baseline": {
+      "training_completion_rate": 0.8297494854871904,
+      "test_brier": 0.14346859169259737,
+      "test_log_loss": 0.46157469481475266
+    },
+    "by_game_state": {
+      "drawing": {
+        "rows": 4377,
+        "completion_rate": 0.8197395476353667,
+        "brier": 0.11943380546932152,
+        "log_loss": 0.37618947013365933
+      },
+      "leading": {
+        "rows": 2827,
+        "completion_rate": 0.850017686593562,
+        "brier": 0.10300417504522998,
+        "log_loss": 0.3327063491366704
+      },
+      "trailing": {
+        "rows": 2664,
+        "completion_rate": 0.8123123123123123,
+        "brier": 0.11947751125967948,
+        "log_loss": 0.37655742502393186
+      }
+    },
+    "by_distance_band": {
+      "short_under_15": {
+        "rows": 4077,
+        "completion_rate": 0.8432671081677704,
+        "brier": 0.11937996924006407,
+        "log_loss": 0.38420023788692637
+      },
+      "medium_15_to_30": {
+        "rows": 4033,
+        "completion_rate": 0.887924621869576,
+        "brier": 0.08874584015604958,
+        "log_loss": 0.2891770873710971
+      },
+      "long_30_plus": {
+        "rows": 1758,
+        "completion_rate": 0.646188850967008,
+        "brier": 0.16360554689805584,
+        "log_loss": 0.48785868988368336
+      }
+    }
+  }
+}

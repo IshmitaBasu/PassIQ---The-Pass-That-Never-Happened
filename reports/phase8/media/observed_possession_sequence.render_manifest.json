@@ -1,0 +1,29 @@
+{
+  "template": "observed_possession_sequence",
+  "renderer_version": "phase8-v1",
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "match_id": 3857261,
+  "possession": 156,
+  "flagship_event": "cc31d4b4-80a2-4914-9dc4-bc618f6efc66",
+  "event_ids": [
+    "4c49ee9f-5f0d-42ea-93e9-e4963bb0a2cf",
+    "aaee7eae-a8c3-4ae8-a036-82d514f6c09d",
+    "01416e43-e4da-4b30-a712-1792772e20fa",
+    "f0c6ab67-2a2f-4be7-805c-f1d2d6dd456d",
+    "1e774963-0b22-413d-b050-417c6b6d2a2c",
+    "cc31d4b4-80a2-4914-9dc4-bc618f6efc66"
+  ],
+  "fps": 12,
+  "duration_seconds": 12,
+  "notice": "Distinct recorded events; arrows are not interpolated tracking or match footage.",
+  "outputs": [
+    {
+      "path": "reports/phase8/media/observed_possession_sequence.mp4",
+      "sha256": "f0a89809cfd7c210046f34c9af07a3a2a35918f5f6673df4f83cab7d2dec6f6d"
+    },
+    {
+      "path": "reports/phase8/media/observed_possession_sequence.gif",
+      "sha256": "134e72032575644785926483cc4396e004c90382be29dad720c8010d9f6515c9"
+    }
+  ]
+}

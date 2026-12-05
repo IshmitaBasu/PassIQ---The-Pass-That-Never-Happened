@@ -59,3 +59,5 @@ See the [reviewer release checklist](docs/reviewer_release_checklist.md) for the
 
 Phase 8 packages the verified system as a reviewer-facing case study, hosted demo, findings, and media showcase. After that release is complete, the planned [Phase 9 player-skill extension](docs/phase9_player_skill.md) will test whether leakage-safe passer, receiver, progression, and finishing estimates improve downstream goal-probability calibration. It preserves anonymous-player fallbacks and does not make causal claims about unattempted passes.
 
+Phase 8 steps 1–5 are available in the [reviewer evidence package](docs/phase8_release.md), including the image-led [flagship case study](docs/phase8_case_study.md), [quantitative findings](docs/phase8_findings.md), and [model card](docs/model_card.md). Deployment and final portfolio packaging remain intentionally deferred.
+

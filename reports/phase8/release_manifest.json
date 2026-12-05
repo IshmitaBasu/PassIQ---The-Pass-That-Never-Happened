@@ -1,0 +1,147 @@
+{
+  "package": "phase8-reviewer-evidence",
+  "generated_at_utc": "2026-12-04T14:33:01.094774+00:00",
+  "flagship_event": "cc31d4b4-80a2-4914-9dc4-bc618f6efc66",
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "model_version": "67758888b57e",
+  "notice": "Data-based tactical illustrations, not match footage. Model estimates are not causal claims.",
+  "input_artifacts": [
+    {
+      "path": "manifests/source_data.json",
+      "sha256": "b0006bc88e6301f0e99363fca4f5c551d5ff2a9d8426806c06b3e6ac7db95e67",
+      "bytes": 51061
+    },
+    {
+      "path": "manifests/splits.json",
+      "sha256": "4b8a620fa5f54e8ea2e1ec9b17390f5173046c9ea192e18faa91f98fa683e68a",
+      "bytes": 962
+    },
+    {
+      "path": "manifests/model_release.json",
+      "sha256": "964ee1173c0456b39649d4b64135d561d9c6eb535554a46041a5d42215c33921",
+      "bytes": 428
+    },
+    {
+      "path": "models/xpass_logistic.joblib",
+      "sha256": "b11479aad1effa52e60f24650efc19ec60f3034ba1b7c90e83e53a935f295ee4",
+      "bytes": 4737
+    },
+    {
+      "path": "models/xt_grid.npz",
+      "sha256": "4daaac5f630fe1880f31c03ac7f5813543120a23daab789a22cece145e5a621e",
+      "bytes": 1518
+    },
+    {
+      "path": "data/gold/candidate_scores.parquet",
+      "sha256": "8e1a44b23b5a65fed06e015d397786acb88c748e64cb743a713b326affab901c",
+      "bytes": 44672279
+    },
+    {
+      "path": "data/gold/decision_rankings.parquet",
+      "sha256": "a9a569183fd5360ca88cbdfa65dc5ee94b7f10058c8ebebb0b6320cec19bfd19",
+      "bytes": 47131571
+    },
+    {
+      "path": "data/gold/decision_sensitivity.parquet",
+      "sha256": "43a6c605fa2d0d53e03fdecee0a976dfd6189918a01100cc3b4f448f921577f3",
+      "bytes": 3493745
+    },
+    {
+      "path": "reports/evaluation/metrics.json",
+      "sha256": "964ee1173c0456b39649d4b64135d561d9c6eb535554a46041a5d42215c33921",
+      "bytes": 428
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "reports/phase8/findings.json",
+      "sha256": "2b648e12448f83a7a083da18b8b5d187c45ef34d2246a4b46cae686fda0279c0",
+      "bytes": 2989
+    },
+    {
+      "path": "reports/phase8/flagship_decision.png",
+      "sha256": "b7a5b063faf7db51e08287d11da181efe3b167aed5c0e9394187d2eaee304472",
+      "bytes": 117483
+    },
+    {
+      "path": "reports/phase8/flagship_decision.svg",
+      "sha256": "044d9cfd6ae70fe7e6e6ac4fa20d043e0e8fb962ad55afc58969713cfd52245c",
+      "bytes": 111191
+    },
+    {
+      "path": "reports/phase8/xt_heatmap.png",
+      "sha256": "1815a4c736a38bce2d0575e6cbcd38af6eb9b904e0f5c0c252276f6cea85b612",
+      "bytes": 79479
+    },
+    {
+      "path": "reports/phase8/xt_heatmap.svg",
+      "sha256": "50dd6609be5e1bf303fab30abf38ee4d1c5021a3cd43614cb8ff187ae73cefb5",
+      "bytes": 120519
+    },
+    {
+      "path": "reports/phase8/architecture_lineage.png",
+      "sha256": "1eb7b7fda73581521812397867e87be93fc1ec96c450027b178631362886412a",
+      "bytes": 75913
+    },
+    {
+      "path": "reports/phase8/architecture_lineage.svg",
+      "sha256": "b4016428f9afbb17a2167b6021b2fe1c686bcab37258951cd2d73a649220ecdd",
+      "bytes": 82529
+    },
+    {
+      "path": "reports/phase8/observed_network.png",
+      "sha256": "bf5ca04d91a69a6444cc6e97ba33d202dd1e3d0f0cfb6291852bafec63cb4f53",
+      "bytes": 461751
+    },
+    {
+      "path": "reports/phase8/xpass_calibration.png",
+      "sha256": "fbe1ed2c50dc7b2b47f08ca0ea795fb0f9cd3ae3e8e318bdb9dede6a71f2bfcf",
+      "bytes": 72927
+    },
+    {
+      "path": "reports/phase8/media/decision_cc31d4b4-80a2-4914-9dc4-bc618f6efc66_high_threat.mp4",
+      "sha256": "889ad9069a50cf20e8ff3bc91ab60eef2bdda7f0a3054f5a1dccf70a8622977c",
+      "bytes": 88446
+    },
+    {
+      "path": "reports/phase8/media/decision_cc31d4b4-80a2-4914-9dc4-bc618f6efc66_high_threat.gif",
+      "sha256": "e5ca0fa9c19d96ae9ccb7de9ad0a87749cae85ab460c2ad6cd984e865986c55d",
+      "bytes": 89353
+    },
+    {
+      "path": "reports/phase8/media/decision_cc31d4b4-80a2-4914-9dc4-bc618f6efc66_high_threat.render_manifest.json",
+      "sha256": "fc6c01ea9742e234527201de2df3dc2bab13bc91e130790900a83c35ccd1e10f",
+      "bytes": 5840
+    },
+    {
+      "path": "reports/phase8/media/observed_possession_sequence.mp4",
+      "sha256": "f0a89809cfd7c210046f34c9af07a3a2a35918f5f6673df4f83cab7d2dec6f6d",
+      "bytes": 52523
+    },
+    {
+      "path": "reports/phase8/media/observed_possession_sequence.gif",
+      "sha256": "134e72032575644785926483cc4396e004c90382be29dad720c8010d9f6515c9",
+      "bytes": 55403
+    },
+    {
+      "path": "reports/phase8/media/observed_possession_sequence.render_manifest.json",
+      "sha256": "e47ac196d84911b8d2fa0f3568e66996ba71b5dbecdb6480e1f7a074465ed6cc",
+      "bytes": 1053
+    },
+    {
+      "path": "reports/phase8/media/observed_team_comparison.mp4",
+      "sha256": "7e45161917b0391f1f132383de072343f759825a1366e99dd9c929801abf2793",
+      "bytes": 201492
+    },
+    {
+      "path": "reports/phase8/media/observed_team_comparison.gif",
+      "sha256": "47413fb57c1f1dbbe3fd9c8276db0b5ed81547bee556e34726a8c37e10e4eb0e",
+      "bytes": 228557
+    },
+    {
+      "path": "reports/phase8/media/observed_team_comparison.render_manifest.json",
+      "sha256": "1bdcd9b47f84567eada7b6a45b500f87aaf15ce2dcd1976f6e15e3e5cdfd52cd",
+      "bytes": 2366
+    }
+  ]
+}

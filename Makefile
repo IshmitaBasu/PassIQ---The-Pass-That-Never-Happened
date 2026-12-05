@@ -1,4 +1,4 @@
-.PHONY: setup data transform dbt train score rank phase4-audit render-clip demo qa preview phase2-visuals lint unit integration reproduce-fixture verify clean-copy docker-build ci test
+.PHONY: setup data transform dbt train score rank phase4-audit render-clip phase8-package verify-phase8 demo qa preview phase2-visuals lint unit integration reproduce-fixture verify clean-copy docker-build ci test
 
 setup:
 	uv sync --extra dev
@@ -25,6 +25,12 @@ phase4-audit:
 
 render-clip:
 	uv run passiq render-clip --event-id $(EVENT_ID) --output-dir reports/media
+
+phase8-package:
+	uv run --locked passiq phase8-package
+
+verify-phase8:
+	uv run --locked passiq verify-phase8
 
 demo:
 	uv run streamlit run app/Home.py

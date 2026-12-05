@@ -24,17 +24,17 @@ The alternative receiver remains anonymous because the open 360 frame does not p
 ## Flagship case study
 
 - [x] Flagship event selected using auditable criteria.
-- [ ] Case-study narrative covers match context, recorded action, alternatives, ranking, sensitivity, and limitations.
-- [ ] Polished 16:9 PNG and SVG are exported from the pinned model release.
-- [ ] A 10–20 second MP4 and GIF are rendered for the flagship event with a verified sidecar manifest.
-- [ ] Dashboard and case-study values agree with the stored ranking artifact.
+- [x] Case-study narrative covers match context, recorded action, alternatives, ranking, sensitivity, and limitations.
+- [x] Polished 16:9 PNG and SVG are exported from the pinned model release.
+- [x] A 10–20 second MP4 and GIF are rendered for the flagship event with a verified sidecar manifest.
+- [x] Dashboard and case-study values agree with the stored ranking artifact.
 
 ## Evidence and findings
 
-- [ ] Publish three to five quantitative findings with numerators, denominators, uncertainty, and plain-language interpretation.
-- [ ] Include at least one finding that challenges the initial hypothesis.
-- [ ] Publish a compact model card covering splits, leakage controls, baseline comparison, calibration, segment performance, limitations, and intended use.
-- [ ] Publish one architecture and data-lineage diagram from source files through dashboard/media outputs.
+- [x] Publish three to five quantitative findings with numerators, denominators, uncertainty, and plain-language interpretation.
+- [x] Include at least one finding that challenges the initial hypothesis.
+- [x] Publish a compact model card covering splits, leakage controls, baseline comparison, calibration, segment performance, limitations, and intended use.
+- [x] Publish one architecture and data-lineage diagram from source files through dashboard/media outputs.
 - [x] Publish a visible limitations and responsible-use statement.
 
 ## Engineering and reproducibility
@@ -42,13 +42,13 @@ The alternative receiver remains anonymous because the open 360 frame does not p
 - [x] CI passes lint, unit tests, fixture ingestion, dbt build, small-fixture training, render smoke tests, and app startup ([verified run](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/actions/runs/47349846396), commit `fe4f2c3`).
 - [x] A clean clone can reproduce the small fixture workflow with one documented command (`uv run --locked python scripts/validate_clean_copy.py`).
 - [x] Docker or an equivalent pinned runtime reproduces the application environment; CI builds the image and verifies Streamlit's health endpoint.
-- [ ] Published demo/model/media artifacts have checksums and documented retrieval rules.
+- [x] Published model/media evidence artifacts have checksums and documented retrieval rules; hosted-demo verification remains separate.
 - [ ] The hosted application loads a real decision and supports PNG, SVG, GIF, and MP4 downloads.
 
 ## Final showcase package
 
-- [ ] Four or more verified figure types are included: decision pitch, xT heatmap, observed network, and calibration/uncertainty.
-- [ ] Three real-data-derived videos are included: decision, observed sequence, and player/team comparison.
+- [x] Four or more verified figure types are included: decision pitch, xT heatmap, observed network, and calibration/uncertainty.
+- [x] Three real-data-derived videos are included: decision, observed sequence, and player/team comparison.
 - [ ] GitHub and professional-network cover images use verified project outputs.
 - [ ] Final README commands, links, counts, metrics, credits, and media notices pass a release review.
 - [ ] Portfolio and CV statements use only verified results and avoid causal or counterfactual claims.
