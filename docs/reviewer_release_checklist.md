@@ -43,6 +43,7 @@ The alternative receiver remains anonymous because the open 360 frame does not p
 - [x] A clean clone can reproduce the small fixture workflow with one documented command (`uv run --locked python scripts/validate_clean_copy.py`).
 - [x] Docker or an equivalent pinned runtime reproduces the application environment; CI builds the image and verifies Streamlit's health endpoint.
 - [x] Published model/media evidence artifacts have checksums and documented retrieval rules; hosted-demo verification remains separate.
+- [x] Compact real-data deployment bundle is checksummed, CI-verified, and smoke-tested against the flagship deep link.
 - [ ] The hosted application loads a real decision and supports PNG, SVG, GIF, and MP4 downloads.
 
 ## Final showcase package

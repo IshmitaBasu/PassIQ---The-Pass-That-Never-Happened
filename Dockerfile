@@ -21,6 +21,7 @@ COPY ${PASSIQ_ARTIFACT_ROOT}/data/gold ./data/gold
 COPY ${PASSIQ_ARTIFACT_ROOT}/manifests ./manifests
 COPY ${PASSIQ_ARTIFACT_ROOT}/models ./models
 COPY ${PASSIQ_ARTIFACT_ROOT}/reports/evaluation ./reports/evaluation
+COPY ${PASSIQ_ARTIFACT_ROOT}/reports/media ./reports/media
 
 RUN test -s data/gold/decision_rankings.parquet \
     && test -s data/gold/passiq.duckdb \

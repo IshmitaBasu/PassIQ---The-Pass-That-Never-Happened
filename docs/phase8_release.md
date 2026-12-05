@@ -13,6 +13,8 @@ uv run --locked passiq verify-phase8
 
 The package command uses the existing pinned World Cup source, model, and ranking artifacts. It creates 16:9 PNG/SVG figures, three MP4/GIF media examples, machine-readable findings, media provenance sidecars, and a release manifest. Verification recomputes every input and output SHA-256 checksum. Use `verify-phase8 --outputs-only` when the ignored raw/model artifacts have not been rebuilt locally.
 
+The Step 6 [deployment package](phase8_deployment.md) is a separate, compact runtime artifact. It keeps all 57,330 ranked events and 375,508 candidate locations while excluding training-only tables and columns. CI verifies the bundle and opens the flagship deep link with all four reviewer downloads before a release can pass.
+
 ## Frozen baseline
 
 - Source commit: `4b73468fc5b0f1950f9f66fada70ad3a4f9327cb`

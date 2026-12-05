@@ -17,4 +17,11 @@ reports/
 *.mp4
 *.gif
 !.gitkeep
+!deployment/artifacts/reports/
+!deployment/artifacts/reports/evaluation/
+!deployment/artifacts/reports/evaluation/**
+!deployment/artifacts/reports/media/
+!deployment/artifacts/reports/media/*.mp4
+!deployment/artifacts/reports/media/*.gif
+deployment/artifacts/reports/dashboard_cache/
 

@@ -12,29 +12,30 @@ if str(APP_ROOT) not in sys.path:
 
 from components.data import event_catalog, event_label, load_rankings, match_label
 
+from passiq.deployment import FLAGSHIP_EVENT_ID, deployment_root
 from passiq.paths import project_root
 from passiq.visuals.animations import render_decision_clip
 from passiq.visuals.decisions import render_decision, scene_for_event
 
-ROOT = project_root()
+ROOT = deployment_root(project_root())
 st.set_page_config(page_title="PassIQ | Decision Room", page_icon="⚽", layout="wide")
 
 
 @st.cache_data(show_spinner=False)
-def _rankings() -> pd.DataFrame:
-    return load_rankings(ROOT)
+def _rankings(root: str) -> pd.DataFrame:
+    return load_rankings(Path(root))
 
 
 @st.cache_data(show_spinner=False)
-def _catalog(rankings: pd.DataFrame) -> pd.DataFrame:
-    return event_catalog(ROOT, rankings)
+def _catalog(root: str, rankings: pd.DataFrame) -> pd.DataFrame:
+    return event_catalog(Path(root), rankings)
 
 
 def _export(event_id: str, utility: str, extension: str) -> Path:
     directory = ROOT / "reports" / "dashboard_cache"
     target = directory / f"{event_id}_{utility}.{extension}"
     if not target.exists():
-        render_decision(scene_for_event(event_id, ranking_method=utility), target)
+        render_decision(scene_for_event(event_id, root=ROOT, ranking_method=utility), target)
     return target
 
 
@@ -68,15 +69,22 @@ def _candidate_table(rows: pd.DataFrame, utility: str) -> pd.DataFrame:
 def main() -> None:
     st.title("PassIQ Decision Room")
     st.caption("Historical StatsBomb 360 decision reconstruction — model estimates, not observed outcomes.")
-    rankings = _rankings()
-    catalog = _catalog(rankings)
+    rankings = _rankings(str(ROOT))
+    catalog = _catalog(str(ROOT), rankings)
+    requested_event = st.query_params.get("event", FLAGSHIP_EVENT_ID)
+    requested_utility = st.query_params.get("utility", "high_threat")
+    if requested_utility not in {"high_threat", "safety_adjusted"}:
+        requested_utility = "high_threat"
+    requested_rows = catalog[catalog.event_id.eq(requested_event)]
 
     with st.sidebar:
         st.header("Select evidence")
         match_ids = sorted(catalog.match_id.dropna().astype(int).unique().tolist())
+        default_match = int(requested_rows.iloc[0].match_id) if not requested_rows.empty else match_ids[0]
         selected_match = st.selectbox(
             "Match",
             match_ids,
+            index=match_ids.index(default_match),
             format_func=lambda value: match_label(catalog[catalog.match_id.eq(value)].iloc[0]),
         )
         match_events = catalog[catalog.match_id.eq(selected_match)].sort_values(["minute", "second"])
@@ -84,13 +92,16 @@ def main() -> None:
         selected_event = st.selectbox(
             "Pass event",
             event_ids,
+            index=event_ids.index(requested_event) if requested_event in event_ids else 0,
             format_func=lambda value: event_label(match_events[match_events.event_id.eq(value)].iloc[0]),
         )
         utility = st.radio(
             "Ranking view",
             options=("high_threat", "safety_adjusted"),
+            index=("high_threat", "safety_adjusted").index(requested_utility),
             format_func=lambda value: "High threat" if value == "high_threat" else "Safety adjusted",
         )
+    st.query_params.from_dict({"event": selected_event, "utility": utility})
 
     event = match_events[match_events.event_id.eq(selected_event)].iloc[0]
     rows = rankings[(rankings.match_id.eq(selected_match)) & (rankings.event_id.eq(selected_event))]
@@ -139,7 +150,7 @@ def main() -> None:
     if generate_clip:
         with st.spinner("Rendering the 12-second MP4 and GIF preview…"):
             try:
-                render_decision_clip(selected_event, ranking_method=utility)
+                render_decision_clip(selected_event, root=ROOT, ranking_method=utility)
             except (OSError, RuntimeError, ValueError) as error:
                 st.error(f"Clip generation failed: {error}")
     mp4, gif = media_base.with_suffix(".mp4"), media_base.with_suffix(".gif")
@@ -150,7 +161,11 @@ def main() -> None:
         clip_two.download_button("Download GIF preview", gif.read_bytes(), gif.name, "image/gif")
 
     with st.expander("Evidence, provenance, and limits"):
-        st.json(scene_for_event(selected_event, ranking_method=utility).as_dict()["provenance"])
+        st.json(
+            scene_for_event(selected_event, root=ROOT, ranking_method=utility).as_dict()[
+                "provenance"
+            ]
+        )
         st.markdown(
             "The plot reconstructs one observed freeze frame. Completion and threat values are model estimates for visible candidate locations; they do not establish that an alternative pass would have been attempted or completed."
         )

@@ -23,3 +23,5 @@ dbt_passiq/target
 !.run/fixture/reports
 !.run/fixture/reports/evaluation
 !.run/fixture/reports/evaluation/**
+!deployment
+!deployment/**

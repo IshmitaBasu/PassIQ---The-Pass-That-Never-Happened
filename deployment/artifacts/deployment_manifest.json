@@ -1,0 +1,70 @@
+{
+  "package": "passiq-hosted-decision-room",
+  "flagship_event_id": "cc31d4b4-80a2-4914-9dc4-bc618f6efc66",
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "model_version": "67758888b57e",
+  "ranked_events": 57330,
+  "candidate_options": 375508,
+  "artifacts": [
+    {
+      "path": "data/gold/decision_rankings.parquet",
+      "bytes": 10794998,
+      "sha256": "a8c6c00470416c90f8301381538449db0f9aa132245fb0f6d70fbb40c1c1a203"
+    },
+    {
+      "path": "data/gold/passiq.duckdb",
+      "bytes": 24391680,
+      "sha256": "9e9ad0dbd51b3a80ecf307e261c421c2cfb3666156846dfc420bc4d3449f4550"
+    },
+    {
+      "path": "manifests/source_data.json",
+      "bytes": 51061,
+      "sha256": "b0006bc88e6301f0e99363fca4f5c551d5ff2a9d8426806c06b3e6ac7db95e67"
+    },
+    {
+      "path": "reports/media/decision_cc31d4b4-80a2-4914-9dc4-bc618f6efc66_high_threat.mp4",
+      "bytes": 88446,
+      "sha256": "889ad9069a50cf20e8ff3bc91ab60eef2bdda7f0a3054f5a1dccf70a8622977c"
+    },
+    {
+      "path": "reports/media/decision_cc31d4b4-80a2-4914-9dc4-bc618f6efc66_high_threat.gif",
+      "bytes": 89353,
+      "sha256": "e5ca0fa9c19d96ae9ccb7de9ad0a87749cae85ab460c2ad6cd984e865986c55d"
+    },
+    {
+      "path": "reports/media/decision_cc31d4b4-80a2-4914-9dc4-bc618f6efc66_high_threat.render_manifest.json",
+      "bytes": 5840,
+      "sha256": "fc6c01ea9742e234527201de2df3dc2bab13bc91e130790900a83c35ccd1e10f"
+    },
+    {
+      "path": "models/xpass_logistic.joblib",
+      "bytes": 4737,
+      "sha256": "b11479aad1effa52e60f24650efc19ec60f3034ba1b7c90e83e53a935f295ee4"
+    },
+    {
+      "path": "models/xt_grid.npz",
+      "bytes": 1518,
+      "sha256": "4daaac5f630fe1880f31c03ac7f5813543120a23daab789a22cece145e5a621e"
+    },
+    {
+      "path": "reports/evaluation/decision_ranking_summary.json",
+      "bytes": 124,
+      "sha256": "323ff1a614669b0539e919d10b4eae8808116b115e2c42e6728caca0bf5dd661"
+    },
+    {
+      "path": "reports/evaluation/feature_importance.json",
+      "bytes": 485,
+      "sha256": "610349287bf2be6a332fb44ba8ad66895fa99e0062765651cff6809204485426"
+    },
+    {
+      "path": "reports/evaluation/metrics.json",
+      "bytes": 428,
+      "sha256": "964ee1173c0456b39649d4b64135d561d9c6eb535554a46041a5d42215c33921"
+    },
+    {
+      "path": "reports/evaluation/xpass_calibration.png",
+      "bytes": 72927,
+      "sha256": "fbe1ed2c50dc7b2b47f08ca0ea795fb0f9cd3ae3e8e318bdb9dede6a71f2bfcf"
+    }
+  ]
+}

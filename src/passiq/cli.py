@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
+from passiq.deployment import build_deployment_package, verify_deployment_package
 from passiq.ingest.normalize import normalize_profile
 from passiq.ingest.source import fetch_profile
 from passiq.models.training import train_and_score
@@ -42,6 +43,8 @@ def main() -> None:
     commands.add_parser("phase8-package")
     phase8_verify = commands.add_parser("verify-phase8")
     phase8_verify.add_argument("--outputs-only", action="store_true")
+    commands.add_parser("deployment-package")
+    commands.add_parser("verify-deployment")
     decision = commands.add_parser("render-decision")
     decision.add_argument("--event-id", required=True)
     decision.add_argument("--output", type=Path, required=True)
@@ -76,6 +79,10 @@ def main() -> None:
         print(json.dumps(build_phase8_package(), indent=2))
     elif args.command == "verify-phase8":
         print(json.dumps(verify_phase8_package(require_inputs=not args.outputs_only), indent=2))
+    elif args.command == "deployment-package":
+        print(json.dumps(build_deployment_package(), indent=2))
+    elif args.command == "verify-deployment":
+        print(json.dumps(verify_deployment_package(), indent=2))
     elif args.command == "render-decision":
         print(json.dumps(render_decision(scene_for_event(args.event_id), args.output), indent=2))
     elif args.command == "render-audit":

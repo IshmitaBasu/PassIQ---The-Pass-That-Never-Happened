@@ -1,0 +1,13 @@
+{
+  "origin_x": 0.012542791970846576,
+  "origin_y": -0.04463988999528788,
+  "destination_x": -0.6704259237958435,
+  "destination_y": 0.014569728587866544,
+  "pass_distance": 0.419922788196548,
+  "pass_angle": -0.014923717159376682,
+  "progression_x": -1.1478252150800115,
+  "closest_visible_defender_distance": 0.5801487508262088,
+  "defenders_in_2_5m_corridor": -0.19707539386523135,
+  "visible_teammate_count": -0.17008346351014797,
+  "actor_count": 0.198484677518105
+}
