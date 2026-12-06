@@ -106,7 +106,7 @@ def main() -> None:
     event = match_events[match_events.event_id.eq(selected_event)].iloc[0]
     rows = rankings[(rankings.match_id.eq(selected_match)) & (rankings.event_id.eq(selected_event))]
     top = rows.sort_values(f"rank_{utility}").iloc[0]
-    confidence = bool(top.selected_pass_association_confident)
+    confidence = bool(rows.selected_pass_association_confident.any())
 
     st.subheader(f"{event.home_team} {int(event.home_score_pre_event)}–{int(event.away_score_pre_event)} {event.away_team}")
     st.caption(

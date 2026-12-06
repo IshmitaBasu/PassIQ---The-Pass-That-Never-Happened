@@ -29,6 +29,8 @@ def test_hosted_bundle_opens_flagship_and_exposes_all_downloads(monkeypatch):
     assert not app.exception
     assert app.selectbox[0].value == 3857261
     assert app.selectbox[1].value == "cc31d4b4-80a2-4914-9dc4-bc618f6efc66"
+    assert any("association is spatially confident" in message.value for message in app.success)
+    assert not any("association is not confident" in message.value for message in app.warning)
     assert [button.label for button in app.get("download_button")] == [
         "Download decision PNG",
         "Download decision SVG",

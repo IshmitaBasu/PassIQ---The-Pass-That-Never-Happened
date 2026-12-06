@@ -4,6 +4,8 @@
 
 The real-data deployment package is complete and verified. It contains all 57,330 ranked events and 375,508 candidate locations from the pinned 64-match World Cup release, a compact read-only database for those events, the source manifest, and the audited flagship MP4/GIF. Training data, raw source files, and unused analytical tables are excluded.
 
+The [public Decision Room](https://passiq-decision-room.streamlit.app/?event=cc31d4b4-80a2-4914-9dc4-bc618f6efc66&utility=high_threat) was opened in a private browser on 6 December 2026. The flagship match, event, and displayed candidate values matched the case study. Live download and interaction checks remain to be confirmed.
+
 The app defaults to flagship event `cc31d4b4-80a2-4914-9dc4-bc618f6efc66` and preserves the selected event and ranking method in query parameters. The stable flagship path is:
 
 ```text
@@ -45,4 +47,4 @@ Before marking Step 6 complete:
 - Switch ranking view and select a second match/event.
 - Record the permanent URL and verification date in the README and reviewer checklist.
 
-The public URL is deliberately not recorded until the live acceptance test passes.
+Keep the hosted-download checklist open until the live acceptance test passes.

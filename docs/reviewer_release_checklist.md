@@ -17,7 +17,7 @@ The alternative receiver remains anonymous because the open 360 frame does not p
 ## Reviewer entry points
 
 - [ ] README opens with a concise product proposition, verified headline results, a flagship visual, and a live-demo link.
-- [ ] Hosted Decision Room opens directly to the flagship event and works without local data preparation.
+- [x] [Hosted Decision Room](https://passiq-decision-room.streamlit.app/?event=cc31d4b4-80a2-4914-9dc4-bc618f6efc66&utility=high_threat) opened directly to the flagship event in a private browser on 6 December 2026.
 - [ ] A 60–90 second real screen recording demonstrates event selection, ranking comparison, uncertainty, and exports.
 - [ ] A short "what this demonstrates" section maps the project to analytics engineering, ML, product, visualization, and communication skills.
 
