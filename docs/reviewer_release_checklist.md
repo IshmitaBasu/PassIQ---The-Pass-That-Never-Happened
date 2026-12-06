@@ -44,7 +44,7 @@ The alternative receiver remains anonymous because the open 360 frame does not p
 - [x] Docker or an equivalent pinned runtime reproduces the application environment; CI builds the image and verifies Streamlit's health endpoint.
 - [x] Published model/media evidence artifacts have checksums and documented retrieval rules; hosted-demo verification remains separate.
 - [x] Compact real-data deployment bundle is checksummed, CI-verified, and smoke-tested against the flagship deep link.
-- [ ] The hosted application loads a real decision and supports PNG, SVG, GIF, and MP4 downloads.
+- [x] The hosted application loads a real decision and supports PNG, SVG, GIF, and MP4 downloads (owner-confirmed live on 6 December 2026).
 
 ## Final showcase package
 

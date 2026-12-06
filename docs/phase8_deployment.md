@@ -4,7 +4,7 @@
 
 The real-data deployment package is complete and verified. It contains all 57,330 ranked events and 375,508 candidate locations from the pinned 64-match World Cup release, a compact read-only database for those events, the source manifest, and the audited flagship MP4/GIF. Training data, raw source files, and unused analytical tables are excluded.
 
-The [public Decision Room](https://passiq-decision-room.streamlit.app/?event=cc31d4b4-80a2-4914-9dc4-bc618f6efc66&utility=high_threat) was opened in a private browser on 6 December 2026. The flagship match, event, and displayed candidate values matched the case study. Live download and interaction checks remain to be confirmed.
+The [public Decision Room](https://passiq-decision-room.streamlit.app/?event=cc31d4b4-80a2-4914-9dc4-bc618f6efc66&utility=high_threat) was opened in a private browser on 6 December 2026. The flagship match, event, and displayed candidate values matched the case study. The project owner confirmed that the PNG, SVG, MP4, and GIF downloads, ranking view, and event selection worked on the live app.
 
 The app defaults to flagship event `cc31d4b4-80a2-4914-9dc4-bc618f6efc66` and preserves the selected event and ranking method in query parameters. The stable flagship path is:
 
@@ -28,7 +28,7 @@ The generated bundle and its checksum manifest are stored under `deployment/arti
 ## Streamlit Community Cloud settings
 
 1. Sign in at [share.streamlit.io](https://share.streamlit.io) with the GitHub account that administers the repository.
-2. Select **Create app** and **Yup, I have an app**.
+2. Select **Create app**, then **Deploy a public app from GitHub**.
 3. Use repository `IshmitaBasu/PassIQ---The-Pass-That-Never-Happened`.
 4. Use branch `master` and entrypoint `app/Home.py`.
 5. Choose an available subdomain such as `passiq-decision-room`.
@@ -37,14 +37,4 @@ The generated bundle and its checksum manifest are stored under `deployment/arti
 
 ## Live acceptance test
 
-Before marking Step 6 complete:
-
-- Confirm the health endpoint at `/_stcore/health` returns `ok`.
-- Open the flagship deep link in a private browser window.
-- Confirm Wales–England and event `cc31d4b4-80a2-4914-9dc4-bc618f6efc66` are selected.
-- Confirm the displayed probability and threat values agree with the case study.
-- Download and open the PNG, SVG, MP4, and GIF.
-- Switch ranking view and select a second match/event.
-- Record the permanent URL and verification date in the README and reviewer checklist.
-
-Keep the hosted-download checklist open until the live acceptance test passes.
+The project owner confirmed the live browser interactions and downloads described above. The real-data container health endpoint was also checked in the [successful CI run](https://github.com/IshmitaBasu/PassIQ---The-Pass-That-Never-Happened/actions/runs/47636871184). An independent HTTP request to the hosted health endpoint encountered Streamlit's access flow, so a hosted health response is not claimed as independently verified.
