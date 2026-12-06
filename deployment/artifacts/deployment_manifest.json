@@ -14,12 +14,12 @@
     {
       "path": "data/gold/passiq.duckdb",
       "bytes": 24391680,
-      "sha256": "9e9ad0dbd51b3a80ecf307e261c421c2cfb3666156846dfc420bc4d3449f4550"
+      "sha256": "4bf98fa887a8ee38230d482c479299e521526240fed2995e1f6a334673e0a082"
     },
     {
       "path": "manifests/source_data.json",
-      "bytes": 51061,
-      "sha256": "b0006bc88e6301f0e99363fca4f5c551d5ff2a9d8426806c06b3e6ac7db95e67"
+      "bytes": 50256,
+      "sha256": "f0bae382c2807a2f238c8d0513be48c2408c421778b018b84ea88729f2ae18d1"
     },
     {
       "path": "reports/media/decision_cc31d4b4-80a2-4914-9dc4-bc618f6efc66_high_threat.mp4",
@@ -33,8 +33,8 @@
     },
     {
       "path": "reports/media/decision_cc31d4b4-80a2-4914-9dc4-bc618f6efc66_high_threat.render_manifest.json",
-      "bytes": 5840,
-      "sha256": "fc6c01ea9742e234527201de2df3dc2bab13bc91e130790900a83c35ccd1e10f"
+      "bytes": 5639,
+      "sha256": "b4146a9536c52cfb3e9c35cc91a6d672e6e0af294174c86f3bc7cb46efab357d"
     },
     {
       "path": "models/xpass_logistic.joblib",
@@ -48,18 +48,18 @@
     },
     {
       "path": "reports/evaluation/decision_ranking_summary.json",
-      "bytes": 124,
-      "sha256": "323ff1a614669b0539e919d10b4eae8808116b115e2c42e6728caca0bf5dd661"
+      "bytes": 118,
+      "sha256": "7dbc3c09638317c565f724c6c9b0ad1699be51962a610ae0245dae8ddef728c3"
     },
     {
       "path": "reports/evaluation/feature_importance.json",
-      "bytes": 485,
-      "sha256": "610349287bf2be6a332fb44ba8ad66895fa99e0062765651cff6809204485426"
+      "bytes": 472,
+      "sha256": "d357e84ef050fd824c73fe5dfbb43052c81b023dc7a1f37da2e1bfd77e9a0e51"
     },
     {
       "path": "reports/evaluation/metrics.json",
-      "bytes": 428,
-      "sha256": "964ee1173c0456b39649d4b64135d561d9c6eb535554a46041a5d42215c33921"
+      "bytes": 409,
+      "sha256": "a75fd7a83392920d257cc6c3a6da579f5b8a7a3f14fd6b989037c4905615b2cc"
     },
     {
       "path": "reports/evaluation/xpass_calibration.png",

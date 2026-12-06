@@ -1,0 +1,2 @@
+deployment/artifacts/*.json text eol=lf
+deployment/artifacts/**/*.json text eol=lf

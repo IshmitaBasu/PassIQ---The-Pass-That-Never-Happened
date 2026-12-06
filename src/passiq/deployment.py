@@ -48,6 +48,11 @@ def _artifact(root: Path, relative: str) -> dict:
     return {"path": relative.replace("\\", "/"), "bytes": path.stat().st_size, "sha256": _sha256(path)}
 
 
+def _copy_text_lf(source: Path, target: Path) -> None:
+    text = source.read_text(encoding="utf-8").replace("\r\n", "\n")
+    target.write_text(text, encoding="utf-8", newline="\n")
+
+
 def deployment_root(root: Path | None = None) -> Path:
     """Return the complete analytical root locally or the compact hosted root."""
     root = root or project_root()
@@ -107,18 +112,27 @@ def build_deployment_package(root: Path | None = None) -> dict:
         destination.close()
         source.close()
 
-    shutil.copy2(root / "manifests" / "source_data.json", manifests / "source_data.json")
+    _copy_text_lf(root / "manifests" / "source_data.json", manifests / "source_data.json")
     media_source = root / "reports" / "phase8" / "media"
     media_stem = f"decision_{FLAGSHIP_EVENT_ID}_high_threat"
     for suffix in (".mp4", ".gif", ".render_manifest.json"):
-        shutil.copy2(media_source / f"{media_stem}{suffix}", media / f"{media_stem}{suffix}")
+        source_file = media_source / f"{media_stem}{suffix}"
+        target_file = media / f"{media_stem}{suffix}"
+        if suffix == ".render_manifest.json":
+            _copy_text_lf(source_file, target_file)
+        else:
+            shutil.copy2(source_file, target_file)
 
     for source_file in sorted((root / "models").iterdir()):
         if source_file.is_file():
             shutil.copy2(source_file, model_output / source_file.name)
     for source_file in sorted((root / "reports" / "evaluation").iterdir()):
         if source_file.is_file() and source_file.suffix != ".svg":
-            shutil.copy2(source_file, evaluation / source_file.name)
+            target_file = evaluation / source_file.name
+            if source_file.suffix == ".json":
+                _copy_text_lf(source_file, target_file)
+            else:
+                shutil.copy2(source_file, target_file)
 
     relative_outputs = [
         "data/gold/decision_rankings.parquet",
@@ -147,7 +161,9 @@ def build_deployment_package(root: Path | None = None) -> dict:
         "artifacts": [_artifact(output, path) for path in relative_outputs],
     }
     manifest_path = output / "deployment_manifest.json"
-    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    manifest_path.write_text(
+        json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
     return {
         "status": "deployment-package-built",
         "output": str(output),
