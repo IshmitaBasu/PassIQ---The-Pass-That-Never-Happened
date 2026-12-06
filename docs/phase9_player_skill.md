@@ -2,7 +2,7 @@
 
 ## Status and dependency
 
-Phase 9 is a planned research extension. It begins only after the Phase 8 reviewer package is complete and does not change the claims or completion status of Phases 0–8.
+Phase 9 is a planned research extension. It can begin after the Phase 8 evidence package, hosted deployment, README, and portfolio draft are ready. The final Phase 8 screen recording and release audit are deferred until after Phase 9; this extension does not change the verified claims of the existing release.
 
 ## Objective
 

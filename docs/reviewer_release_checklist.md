@@ -16,10 +16,10 @@ The alternative receiver remains anonymous because the open 360 frame does not p
 
 ## Reviewer entry points
 
-- [ ] README opens with a concise product proposition, verified headline results, a flagship visual, and a live-demo link.
+- [x] README opens with a concise product proposition, verified headline results, a flagship visual, and a live-demo link.
 - [x] [Hosted Decision Room](https://passiq-decision-room.streamlit.app/?event=cc31d4b4-80a2-4914-9dc4-bc618f6efc66&utility=high_threat) opened directly to the flagship event in a private browser on 6 December 2026.
-- [ ] A 60–90 second real screen recording demonstrates event selection, ranking comparison, uncertainty, and exports.
-- [ ] A short "what this demonstrates" section maps the project to analytics engineering, ML, product, visualization, and communication skills.
+- [ ] A 60–90 second real screen recording demonstrates event selection, ranking comparison, uncertainty, and exports (deferred until after Phase 9; [draft guide](phase8_demo_recording.md)).
+- [x] A short "what this demonstrates" section maps the project to analytics engineering, ML, product, visualization, and communication skills.
 
 ## Flagship case study
 
@@ -52,4 +52,4 @@ The alternative receiver remains anonymous because the open 360 frame does not p
 - [x] Three real-data-derived videos are included: decision, observed sequence, and player/team comparison.
 - [ ] GitHub and professional-network cover images use verified project outputs.
 - [ ] Final README commands, links, counts, metrics, credits, and media notices pass a release review.
-- [ ] Portfolio and CV statements use only verified results and avoid causal or counterfactual claims.
+- [x] [Portfolio and CV draft](portfolio_materials.md) uses verified results and avoids causal or counterfactual claims; review it again after Phase 9 before publication.

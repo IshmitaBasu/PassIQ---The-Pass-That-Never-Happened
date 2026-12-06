@@ -2,7 +2,7 @@
 
 ## Status
 
-Steps 1–5 are complete: the real-data baseline is frozen, the flagship case study and media are produced, quantitative findings are published, and the model/architecture evidence package is assembled. Deployment, the 60–90 second product demonstration, README redesign, portfolio copy, and final tagged release remain deferred to steps 6–10.
+Steps 1–6 are complete: the baseline, case study, findings, evidence package, and [hosted Decision Room](phase8_deployment.md) are available. The README and [portfolio draft](portfolio_materials.md) are prepared. The 60–90 second recording, final release review, and tag remain open and are scheduled after the Phase 9 feasibility and implementation work.
 
 ## Reproduce and verify
 
@@ -30,5 +30,6 @@ The Step 6 [deployment package](phase8_deployment.md) is a separate, compact run
 - [Model card](model_card.md)
 - [Architecture and lineage](architecture.md)
 - [Reviewer release checklist](reviewer_release_checklist.md)
+- [Portfolio and CV draft](portfolio_materials.md)
 
 The three videos are a model-estimated flagship decision, a sequence of distinct recorded events in the flagship possession, and a descriptive team comparison. None uses broadcast footage or invented player movement.
