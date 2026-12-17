@@ -3,23 +3,28 @@ from __future__ import annotations
 
 import argparse
 import json
-from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import joblib
 import numpy as np
 import pandas as pd
-from sklearn.impute import SimpleImputer
-from sklearn.linear_model import LogisticRegression
-from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import StandardScaler
-
-from phase9_context_baseline import FEATURES, SEED, calibration_bins, metrics, paired_bootstrap, rows_for_match
+from phase9_context_baseline import (
+    FEATURES,
+    SEED,
+    calibration_bins,
+    metrics,
+    paired_bootstrap,
+    rows_for_match,
+)
 from phase9_expanded_audit import git_blob
 from phase9_mixed_scope_audit import SCOPES
 from phase9_player_history import historical_actions, summarize_passing
 from phase9_scope_catalog import COMMIT, SOURCE, TREE_URL, digest, get_bytes
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ["completion_over_context", "completed_x_displacement_over_context", "passing_n_log"]
