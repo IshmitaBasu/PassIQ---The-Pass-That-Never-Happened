@@ -1,0 +1,1394 @@
+{
+  "status": "no_go_candidate_not_approved",
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "tree_url": "https://api.github.com/repos/hudl/open-data/git/trees/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb?recursive=1",
+  "tree_response_sha256": "c634c02fac3992bf9645ae84aee0ed8d10eed57bf99368c1e8e8140562260039",
+  "builder_sha256": "2260fceaf66e55bba8f9e0454414ebc0c8fc41fd237ce303d379eaf8e9cfe354",
+  "candidate": {
+    "train": "UEFA Euro 2020 (played 2021)",
+    "validation": "FIFA World Cup 2022",
+    "test": "UEFA Euro 2024"
+  },
+  "splits": {
+    "train": {
+      "matches": 51,
+      "match_score_goals": 142
+    },
+    "validation": {
+      "matches": 64,
+      "match_score_goals": 172
+    },
+    "test": {
+      "matches": 51,
+      "match_score_goals": 117
+    }
+  },
+  "lineup_coverage": {
+    "train": {
+      "roster_entries": 2345,
+      "player_match_with_position_intervals": 1576,
+      "position_intervals": 2059,
+      "intervals_open_ended": 1138,
+      "no_position_intervals": 769
+    },
+    "validation": {
+      "roster_entries": 3244,
+      "player_match_with_position_intervals": 1995,
+      "position_intervals": 2958,
+      "intervals_open_ended": 1422,
+      "no_position_intervals": 1249
+    },
+    "test": {
+      "roster_entries": 2587,
+      "player_match_with_position_intervals": 1589,
+      "position_intervals": 2275,
+      "intervals_open_ended": 1137,
+      "no_position_intervals": 998
+    }
+  },
+  "distinct_active_lineup_players": {
+    "train": 490,
+    "validation": 680,
+    "test": 493
+  },
+  "test_active_players_seen_in_train": 189,
+  "test_active_player_team_pairs_seen_in_train": 189,
+  "test_outcome_audit": {
+    "groups": 8102,
+    "missing_possession_events": 0,
+    "valid_groups": 8092,
+    "eligible_passes": 51441,
+    "goal_possessions": 104,
+    "positive_pass_rows": 748,
+    "excluded_ambiguous_or_own_goal_groups": 10
+  },
+  "source_files": [
+    {
+      "path": "data/matches/55/43.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/matches/55/43.json",
+      "sha256": "6467df80bd2abd7698ab84a6409523c573d2aad25462f1cbae90efdeb29831b6",
+      "git_blob_sha1": "4f838945d905b2654ac983d52ffd2861d2cb800d"
+    },
+    {
+      "path": "data/matches/43/106.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/matches/43/106.json",
+      "sha256": "b9d7516dc9919a825f04c204ca85487958c8a2431e84140a48e944934661efc7",
+      "git_blob_sha1": "7e259140298f3de247ab94f1f4e026619c0f612b"
+    },
+    {
+      "path": "data/matches/55/282.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/matches/55/282.json",
+      "sha256": "70aa07d8a73e899d501c3edcd39b4bea0d4ae1d48bce7b59c4619869a13adc1b",
+      "git_blob_sha1": "795fe0d361c414b3ec2be6fa6623986c320f7f68"
+    },
+    {
+      "path": "data/events/3930158.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930158.json",
+      "sha256": "4c7412bf2e4a25d7bdf9c0e5f78fbb55c8fc30a918c68a48eb7c7a434d3e91a9",
+      "git_blob_sha1": "f8029836b881dc3bb767c0ae56d52355a799d7ae"
+    },
+    {
+      "path": "data/events/3930159.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930159.json",
+      "sha256": "694c7c4422592ee3a38a1f6375004d23355d40f8918c705a9df967e063dcce40",
+      "git_blob_sha1": "11e0a73c1f948bffb6e7dbef443e0b68eabdb5bd"
+    },
+    {
+      "path": "data/events/3930160.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930160.json",
+      "sha256": "e04ef2100f09adeab65d8a63c389fbf9487323223f9027b12abbeb4b577b8790",
+      "git_blob_sha1": "d6f68f679c4358d4dec69cd25b4bc2e17b6cd6ac"
+    },
+    {
+      "path": "data/events/3930161.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930161.json",
+      "sha256": "4c87b1547af72dabb5eb812f16749b24f196d4735606efd06a20c494372f32e5",
+      "git_blob_sha1": "d112b2faf6483603906ecac605be74d1b1d4b3fc"
+    },
+    {
+      "path": "data/events/3930162.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930162.json",
+      "sha256": "e97379bf5fc05d24d07c7ac98defc2856203d0fd8c52b64c05dec19f0e768e37",
+      "git_blob_sha1": "00cc605ffd5e6f6800d7a20cd8d6c68eb9de13d4"
+    },
+    {
+      "path": "data/events/3930163.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930163.json",
+      "sha256": "1e73b8517f4a51d08eced1c77995c188b9eddcec0cb599c8f5067fd007b29b13",
+      "git_blob_sha1": "dd4b4f3e1511dc19fb7d38daed8b14d0e964722c"
+    },
+    {
+      "path": "data/events/3930164.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930164.json",
+      "sha256": "573e66df5216af87f1d90fcea9981717a2fb7a1d8c634cd358c8df5347298c60",
+      "git_blob_sha1": "7a07e79762e94adb63446298dc977bbbce90786b"
+    },
+    {
+      "path": "data/events/3930165.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930165.json",
+      "sha256": "3450034b725d7e8145a283ba2a8de31499a9c2b44d8b0164302805c2f3f22698",
+      "git_blob_sha1": "3ad6fe8c4dd87643260d0d10f10b36b19274fc30"
+    },
+    {
+      "path": "data/events/3930166.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930166.json",
+      "sha256": "aae2a1e51c98abb3f35f7898ddadc5641132907bd0a758b45ca0f5776e33c3a2",
+      "git_blob_sha1": "0c75251db375d202f327d24398c3eb160d8c0b57"
+    },
+    {
+      "path": "data/events/3930167.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930167.json",
+      "sha256": "4dbd82ba45e05f8b3ec16965f221fcbf6b788256ee49419c15bab3fbbf8048f8",
+      "git_blob_sha1": "2f70f5840ac51bc2e91ed597ba6a25d5f6dd219c"
+    },
+    {
+      "path": "data/events/3930168.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930168.json",
+      "sha256": "c125d9215805fbf285226b89e5de5b87376111a7a969eaf4de3d01be69bf6272",
+      "git_blob_sha1": "1e3904f7e4906a29747516fe458b5711d03ab945"
+    },
+    {
+      "path": "data/events/3930169.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930169.json",
+      "sha256": "07b490aeec4ea23dd77c05351f0d846e2ad8210d1cf40458b63d9a3c0aef137c",
+      "git_blob_sha1": "27cc717e6a0ea184eadbea29b77c623786e2d092"
+    },
+    {
+      "path": "data/events/3930170.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930170.json",
+      "sha256": "3d0641d64fd8c76ef7797902405ef68178488c754518ad52d42597d09a05699c",
+      "git_blob_sha1": "8e30597749401ff83f8c7d32ae4c8fda71ea5665"
+    },
+    {
+      "path": "data/events/3930171.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930171.json",
+      "sha256": "d4f834a5c560f9af3095351aaaf5f308dde96fae230a00da788b468e18606d7f",
+      "git_blob_sha1": "803d57726ed5ea13b9861c60cb97b641e6858420"
+    },
+    {
+      "path": "data/events/3930172.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930172.json",
+      "sha256": "abf0a997a0723ad593eee176d4dff387a1e72ce95093942dd47125a4d783b9c3",
+      "git_blob_sha1": "89cd177c0986a2d0371c648a664cd2aa70a0f6c2"
+    },
+    {
+      "path": "data/events/3930173.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930173.json",
+      "sha256": "acf4f80fdf726920ccfed08359e8b6853da676abb9f5e9b8cc3b26c387d69f1a",
+      "git_blob_sha1": "d16d033b6896c67b931e484695d9591c4925e8e8"
+    },
+    {
+      "path": "data/events/3930174.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930174.json",
+      "sha256": "eb07ab0fe87cd5ecf06863ecf4d1ff878d5b23dbdf808fb7742c14b7e5cc6a80",
+      "git_blob_sha1": "2eb947147ed9a45e601916c70c4af96fe3ec5a4d"
+    },
+    {
+      "path": "data/events/3930175.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930175.json",
+      "sha256": "47ca0ed1482c400b7cbb4abd8dbe00791f68f50a765f4019ee47080bcfda79f4",
+      "git_blob_sha1": "a246a0fab751ab969d17c1ae956d503bf510156b"
+    },
+    {
+      "path": "data/events/3930176.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930176.json",
+      "sha256": "7f4043b0afe1a97ce5c47a674c56edf8cc9d02773a9b0cf38419b6c1cd423cdd",
+      "git_blob_sha1": "9bc19665e5fccb47e8202b6a97776d0f42dd13b8"
+    },
+    {
+      "path": "data/events/3930177.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930177.json",
+      "sha256": "3f996dc352237a3260abdc128099c554d49bdbf64e27250647b072ceaa370bb2",
+      "git_blob_sha1": "0d8316992f8e10956afff5e03e2de118c47215af"
+    },
+    {
+      "path": "data/events/3930178.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930178.json",
+      "sha256": "c30cf383f2c3f85ce28dff572cdc8d8d1a51217755a70a05090ef36e90ba801a",
+      "git_blob_sha1": "4eb4cc293ae736e52b8982852839e9365bcf6e2c"
+    },
+    {
+      "path": "data/events/3930179.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930179.json",
+      "sha256": "a65d0878381a7acdaebc74ad937f6451c4c1ddd6f47ae08abaf018867fdf47c6",
+      "git_blob_sha1": "aa1f900d9992b6ef8fca61edf241d9863caa45b5"
+    },
+    {
+      "path": "data/events/3930180.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930180.json",
+      "sha256": "aff9750bc5b7223c89c805e048d412616e627f45378ded0ac79f642e498f5b3b",
+      "git_blob_sha1": "d192f66843ffbfb69ba6fc32aeb08da1701694df"
+    },
+    {
+      "path": "data/events/3930181.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930181.json",
+      "sha256": "3cf0b798289f035d0880f789126b1eee83cd947280d16488ba62978b69c294c7",
+      "git_blob_sha1": "741010ef86316cc501a252bd5efb8994991d8e0d"
+    },
+    {
+      "path": "data/events/3930182.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930182.json",
+      "sha256": "48cd23ecd5e033fb3a5d3084757a833fe024d26ff02ee05ff206e2577027e768",
+      "git_blob_sha1": "c79bc9ed1f6ed9b3d3a05e1cb20b2ff3281346f7"
+    },
+    {
+      "path": "data/events/3930183.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930183.json",
+      "sha256": "d9127adb5f8ca29137912a8d30744496e011599fdfcdae41434a937ceb39ca80",
+      "git_blob_sha1": "2771838222b362fcc2ad52bcd8128d7a237e4144"
+    },
+    {
+      "path": "data/events/3930184.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3930184.json",
+      "sha256": "b32ec79b13e1a1606634f677bd7713ad272bbe38e9c7ef955d6237ac1b689765",
+      "git_blob_sha1": "c6c7f8d8b5a9fcef87c4761c1a052ce3322203a2"
+    },
+    {
+      "path": "data/events/3938637.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938637.json",
+      "sha256": "031b6bcc24b43b9d5e0ef444f65db4dba2f7504391532eafe891ecd1e7ad6130",
+      "git_blob_sha1": "06c7d676b2e143d4749c98269de2677872761d05"
+    },
+    {
+      "path": "data/events/3938638.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938638.json",
+      "sha256": "b642135a6ac4e0b10c5a96d26498eb1d9a7a3c00abc2cef989f873bbc4cccfef",
+      "git_blob_sha1": "e7cc377268b5708f3505566c6245d9c19f1fee2e"
+    },
+    {
+      "path": "data/events/3938639.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938639.json",
+      "sha256": "328aca7629193a2780f449d0026e8d356096fc20b47a0305219c192fe661c15f",
+      "git_blob_sha1": "d678fd30d7b786f648ea87b8b50b8822e5750ba5"
+    },
+    {
+      "path": "data/events/3938640.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938640.json",
+      "sha256": "eb9e13650dcab1bc41738f5b9577377b5e3c55c9528fcfbaf947dd28a62d9975",
+      "git_blob_sha1": "a52c250fb0d647e26b3e450076fba5b15ee30ba6"
+    },
+    {
+      "path": "data/events/3938641.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938641.json",
+      "sha256": "6ca66b263f739a45abb783ea10f8d4ba7ca58e4634fbdde0fbbf557328e9ab48",
+      "git_blob_sha1": "a1064d1ddb25fd339aa20fdde6b05048d4a1a0d1"
+    },
+    {
+      "path": "data/events/3938642.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938642.json",
+      "sha256": "a370edcf9fc4d809314c3768579eee2926e7136a4e1a9eec618749fd1171766e",
+      "git_blob_sha1": "b50b693cae7fb09756f5dad6fa27fba50afbfb75"
+    },
+    {
+      "path": "data/events/3938643.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938643.json",
+      "sha256": "6dfb69ed3be4797cb610756c07e72e81c86c211479b3ff16fa668d73141581ea",
+      "git_blob_sha1": "02d81f7b1c264889c710882bd987851d5fa71ee5"
+    },
+    {
+      "path": "data/events/3938644.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938644.json",
+      "sha256": "e3505f31e5ecb6ea6b94514dccdff7c63d82ec2e4244dff40b91dabe8f1b1494",
+      "git_blob_sha1": "9c94269591cd90720227966c0f9ffb0249df1be5"
+    },
+    {
+      "path": "data/events/3938645.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3938645.json",
+      "sha256": "f93b68287bf0c334574d8331c8bf298db1ebb363b6e8d764f3872d64a0e9a1bf",
+      "git_blob_sha1": "9954e396f22e3b86ea2413f04abb040bd9c325fe"
+    },
+    {
+      "path": "data/events/3940878.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3940878.json",
+      "sha256": "3fcb21720b9df15390e996f76f2e8713e6756aeedd502b62a5ea5bd955351a60",
+      "git_blob_sha1": "03e19969967e9eabd6c017285aefd1e2d402db71"
+    },
+    {
+      "path": "data/events/3940983.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3940983.json",
+      "sha256": "e46855568db36550730428cbdf0251716d8e6768639482ad9c56ce0c1d5c377f",
+      "git_blob_sha1": "e97f3aa6e074583ffe119b15c19347fa08dd5a34"
+    },
+    {
+      "path": "data/events/3941017.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941017.json",
+      "sha256": "45b618a2b04258310bb696370b83251ec79846783eac7c0e9ac9e2be7f90c07e",
+      "git_blob_sha1": "c5e1f6f62202e5a67af6689989c78ac853a5e608"
+    },
+    {
+      "path": "data/events/3941018.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941018.json",
+      "sha256": "62f65d56f69ce4ed8e9d7950d0c8897acbcac9db318e7abbe469c1f77f698aad",
+      "git_blob_sha1": "e1c4797157beb199d99fe6bac749ffe64edd0ba2"
+    },
+    {
+      "path": "data/events/3941019.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941019.json",
+      "sha256": "3d2e6e72f95bf7c4aca447f8e8c082ada20f5fc78a64a4ea50456a8159f29428",
+      "git_blob_sha1": "b5f8f50d61d2b9295ba813e4449a407bc693b40d"
+    },
+    {
+      "path": "data/events/3941020.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941020.json",
+      "sha256": "fed12f03582eb53308e6f831130e81924d17023f29b199e28e3672812f5cb696",
+      "git_blob_sha1": "ca1f2b044ee59c8543b01c42ea9383034371110e"
+    },
+    {
+      "path": "data/events/3941021.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941021.json",
+      "sha256": "63913270d365347be4367a699cf6c8e77225cb4fd8e5cb4d8a33063244f6fe9e",
+      "git_blob_sha1": "aff9f72ab40e0e659a316a65105521b9f0729daf"
+    },
+    {
+      "path": "data/events/3941022.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3941022.json",
+      "sha256": "6d8a1604a6db456e98279f1cb31cd4f556bb55bd6534bed18e293ca7e70246a5",
+      "git_blob_sha1": "26fe6b3d16940fc0347fd7326cbba1fe72a04430"
+    },
+    {
+      "path": "data/events/3942226.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942226.json",
+      "sha256": "e4e0aba5eecdc7d136a54173fc5a3a51b3f179efc5e815be3aa8291e0ae5437c",
+      "git_blob_sha1": "d1c1c52ad168335ec6d919c68a81756b110ae762"
+    },
+    {
+      "path": "data/events/3942227.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942227.json",
+      "sha256": "b0bc13e5fa3b548afe8a8435ca932f304fd9d8bb994df51882d54ddaa766a6be",
+      "git_blob_sha1": "ff7ff017e2475ac7512a18a6128eeeb7fee244ee"
+    },
+    {
+      "path": "data/events/3942349.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942349.json",
+      "sha256": "331477f8fb6adc208588a20bc7329ba00396ae3f711bd91b441feaacf96e626a",
+      "git_blob_sha1": "8fbd47da3f0ddd8dca8fb2cd9e3a8483cc88fdfa"
+    },
+    {
+      "path": "data/events/3942382.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942382.json",
+      "sha256": "31a3da99f63c52f83d69e5cdf2b26c14851da6d51765320d95f80b85b50a0a5f",
+      "git_blob_sha1": "e7f76fded8bbb183f259933660b8a052951fbcab"
+    },
+    {
+      "path": "data/events/3942752.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942752.json",
+      "sha256": "2422cf9024265c773c1002e51a707db15d2b890c3851a9321ffbeb0c23c5b72d",
+      "git_blob_sha1": "dd97b788c8ec263299d6b007293c10eacf3b6c1d"
+    },
+    {
+      "path": "data/events/3942819.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3942819.json",
+      "sha256": "5bf91f83b4ea6e5fa6fd3207c347b65ccce5124ae2040689509895ef5c0ab1b5",
+      "git_blob_sha1": "cafdf2639941a298790bc6c69dc3e38c4e80a3d6"
+    },
+    {
+      "path": "data/events/3943043.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3943043.json",
+      "sha256": "cd6ab2cf6c129cdc35d43242006582f69f6419d9041dd417405171f91ab26989",
+      "git_blob_sha1": "f04b7083e9cebbca9313213f9d7fa63924a7fd63"
+    },
+    {
+      "path": "data/lineups/3788741.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788741.json",
+      "sha256": "5874bcd25f9c75b12ebcf14b1fa46507a349ac4de822ffe07f876d2edbe0cfca",
+      "git_blob_sha1": "861148d860f7954ccdf2c678f2b1a03bb09e5f78"
+    },
+    {
+      "path": "data/lineups/3788742.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788742.json",
+      "sha256": "1704a8eee9edd5fbb3f978a217628274f77060a429f81528c48ed8c306e0a587",
+      "git_blob_sha1": "2ef466ad5a296c1362b7f1fad602340f3fac68a4"
+    },
+    {
+      "path": "data/lineups/3788743.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788743.json",
+      "sha256": "ad70064fdeca68d5d2f515a3937f901ff49c58b124e3c1cb8a5a33e43fefdb10",
+      "git_blob_sha1": "abbd63fc0e5b5c3ce9b6e0e4774770050a893b63"
+    },
+    {
+      "path": "data/lineups/3788744.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788744.json",
+      "sha256": "bea2a214716cbb979f9a9106a8416cd6653c432a6d16b3f73a0a5e700de4b8b3",
+      "git_blob_sha1": "c6e4591bfbd6fb61ee52158efed6d55253d29a76"
+    },
+    {
+      "path": "data/lineups/3788745.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788745.json",
+      "sha256": "da98a82460a064172a3ac298b26d4a8de5b75cf20069e16ebdf05783ada1357a",
+      "git_blob_sha1": "c45bbb08febf54448deaec1121bb8681677b5c95"
+    },
+    {
+      "path": "data/lineups/3788746.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788746.json",
+      "sha256": "2da5149c6b400f1eb93ea9530562c197924fb98893bc56bbc02f3fd6d7e8e567",
+      "git_blob_sha1": "ecf61adbddf9d2e3992c7ffac0855dda13c9e4c0"
+    },
+    {
+      "path": "data/lineups/3788747.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788747.json",
+      "sha256": "51846a1f4bb9a2dab1a762cf6195c4896928b1ef82bdc5ccc18197e03195ee8e",
+      "git_blob_sha1": "ab702c62777e90bd3083ff81cfbf533329350b86"
+    },
+    {
+      "path": "data/lineups/3788748.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788748.json",
+      "sha256": "5d736e934d1ae2c785e1a973b93f5cb758c79e3ca3f1e9ea9a9c0e299eef5a76",
+      "git_blob_sha1": "5c5e8cba7fd14522e61b37ff4b1a6a54077aeee6"
+    },
+    {
+      "path": "data/lineups/3788749.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788749.json",
+      "sha256": "83a3f8dd5275d8e74e298f147161a7ad72fe5283c22565cb89a15c19a95b2df3",
+      "git_blob_sha1": "f7ff7811f4588878aba5301e767eb5cb5921a35b"
+    },
+    {
+      "path": "data/lineups/3788750.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788750.json",
+      "sha256": "b30af1341ad8f61c4bcdfae293a6fa8b5f331f59cd8e9cb3dffbef780f012da8",
+      "git_blob_sha1": "deba2d147d222e5ad038846d4ada4f179a3c1827"
+    },
+    {
+      "path": "data/lineups/3788751.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788751.json",
+      "sha256": "91dd96d37208161e35baaebf2824aef9d05b573d5b219c771a6872071567593c",
+      "git_blob_sha1": "6bf920b0018868af17fd8635de72be7cf22b6325"
+    },
+    {
+      "path": "data/lineups/3788752.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788752.json",
+      "sha256": "a6e9c54fc16c524797d2f648bb8fbfc164cdf5dbcccd6c9aab7b10361d152b3f",
+      "git_blob_sha1": "4478d0e7ab1214e787ce20e7a33d3d97fd7ba921"
+    },
+    {
+      "path": "data/lineups/3788753.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788753.json",
+      "sha256": "85b36a114f0247edff32d21b3ea9a912a173b2aed42e94c9eeb0199c0db54616",
+      "git_blob_sha1": "c670646584e5d5b8ab0cccff956aed384c4c495a"
+    },
+    {
+      "path": "data/lineups/3788754.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788754.json",
+      "sha256": "4fac95bd429f2997f5d02ea4bdd20c40bee274de2b116cbf31d54619ce02ed35",
+      "git_blob_sha1": "6111630554e891ddef0bddd37c0e2dbbc470978f"
+    },
+    {
+      "path": "data/lineups/3788755.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788755.json",
+      "sha256": "d7af94fd3f4da12f73a640dc848e7fb0af51f4fc49d3eba1ac237bd53f3eba5c",
+      "git_blob_sha1": "d7ea7425e4277deb1448bbb8914f1b7932a8162e"
+    },
+    {
+      "path": "data/lineups/3788756.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788756.json",
+      "sha256": "d083d63fd2c2d4e049504b11bfda45a04ef496981e59dadb5c8b43b99df51cbc",
+      "git_blob_sha1": "80207136c5289ea164e9e478dbe512a9396c599f"
+    },
+    {
+      "path": "data/lineups/3788757.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788757.json",
+      "sha256": "9c8bd4690ed16237fb6cc463d7160d8f330555f69975a55296a25460286eb56f",
+      "git_blob_sha1": "bbd1f5cc2dcf398ac269445fb431c7a901264abb"
+    },
+    {
+      "path": "data/lineups/3788758.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788758.json",
+      "sha256": "fb4ea67655bf62cc72adcfc1a6255cb8880518f922320b2f4254a79c68c0a2c0",
+      "git_blob_sha1": "2fdf80e9be5e1bdbd11340e3f3c7e399e8fc0bc4"
+    },
+    {
+      "path": "data/lineups/3788759.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788759.json",
+      "sha256": "15146dc33d898a1f4934356fa5af16dc7eb76ca19998dd96b4829c5986b13f7f",
+      "git_blob_sha1": "5de4a393f51ec5d1cc7fa1e8e4b58826b8f06040"
+    },
+    {
+      "path": "data/lineups/3788760.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788760.json",
+      "sha256": "f8fc7af7d0d8651bef006ca537a3f84d1af777392934fb2f33e955972b78b8ec",
+      "git_blob_sha1": "db4e1da5ba0b8938d67e22349fe565d8713657de"
+    },
+    {
+      "path": "data/lineups/3788761.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788761.json",
+      "sha256": "af549f133597134d74d669a67ab868845c2c183ff903c754ddca757fb889f94b",
+      "git_blob_sha1": "f38dae1ab93ec497d088fde0cb7878d64a02109b"
+    },
+    {
+      "path": "data/lineups/3788762.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788762.json",
+      "sha256": "7db60d0bc00af12e42cf7f25d9c17dc135c3279d9d31e47048117624d1bcf15f",
+      "git_blob_sha1": "fdd3bde37012d9bd5073ea26f965f0e03d9cc7ce"
+    },
+    {
+      "path": "data/lineups/3788763.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788763.json",
+      "sha256": "edc720f6c2fa1ed967a3f567e700aee705ba7256db4865bc31c66bf9160fe7db",
+      "git_blob_sha1": "d975a6b2b027fb8644d7a087ec224044d7caba8a"
+    },
+    {
+      "path": "data/lineups/3788764.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788764.json",
+      "sha256": "35c78a0b2a3f735ab33586ef7a4f07e49c963b76e4606d0aba5e860d5fd7cff9",
+      "git_blob_sha1": "fd2063c49e5d0caaf980cf6e747e508d012ac5d8"
+    },
+    {
+      "path": "data/lineups/3788765.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788765.json",
+      "sha256": "1933a2483d090af81946b6a2c8101924a8af4ddff818a961f4f45328ad6926de",
+      "git_blob_sha1": "a358fbf85cabc791a3cd2b701c1a54d3ae892fcc"
+    },
+    {
+      "path": "data/lineups/3788766.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788766.json",
+      "sha256": "658f1be07a656bc57f68b1e62897997b93df96984f9b1336737a2f549308f249",
+      "git_blob_sha1": "9ed22027656afe3e803815d0275713b7e9c4006c"
+    },
+    {
+      "path": "data/lineups/3788767.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788767.json",
+      "sha256": "109be8716d7d294241f4830b81b3fcf65bd4aa565804398faa8f1c7b8604da5b",
+      "git_blob_sha1": "09b01b401f850accc6e4d9a5435ad4b4a2b5c189"
+    },
+    {
+      "path": "data/lineups/3788768.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788768.json",
+      "sha256": "0c4d9358f52c8e5d6ef9893695db43b9d9180340313b72756a61d8e71f33c8f4",
+      "git_blob_sha1": "257de33e4512a6f072235fd0e3aee7cf72123592"
+    },
+    {
+      "path": "data/lineups/3788769.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788769.json",
+      "sha256": "d95c83433f3cf4b1a9b269ef6b277bd56ceb8d2bf8fd426b3c8d4dd5f68944a8",
+      "git_blob_sha1": "4c7afc65b94bbeabaf0d5c9256db4242ce77103d"
+    },
+    {
+      "path": "data/lineups/3788770.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788770.json",
+      "sha256": "085e2ad86a186443714644594b351bbb386ec4df5ab3e518b1076dd357e7f5b2",
+      "git_blob_sha1": "05c7f6609f5966fd61f7b60a5cdb1435473a3d41"
+    },
+    {
+      "path": "data/lineups/3788771.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788771.json",
+      "sha256": "3ae3ef3f977dce73a36dc981ea2006465ec68f86ab8d81ee55661a1aaf27e536",
+      "git_blob_sha1": "774ba0ac399ac407bf2fbd4bd49f96364e916511"
+    },
+    {
+      "path": "data/lineups/3788772.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788772.json",
+      "sha256": "484cb9fc6f567936b7f84308ed0b9c135781ff0e360a90175f0f3fdaef82d7fa",
+      "git_blob_sha1": "f9c250f578ff3fc0589a8c4393e84fae9445f17d"
+    },
+    {
+      "path": "data/lineups/3788773.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788773.json",
+      "sha256": "6cc7e3fada397b6d9e201585bf9d90ef4e07b7346474472af5b25c1945f904d1",
+      "git_blob_sha1": "e3535b7f03ad82e46cd75f6c6ded3fdf9f896bdf"
+    },
+    {
+      "path": "data/lineups/3788774.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788774.json",
+      "sha256": "c7b4e1daa000f5d17ba09d3c1aa290a963d6de8266fa19d596f24c9359f6fa3a",
+      "git_blob_sha1": "83315ba2c5d4e6c0bd4871e399d13a32c3d86ebc"
+    },
+    {
+      "path": "data/lineups/3788775.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788775.json",
+      "sha256": "617237450d01d0f916832727c8f97679d950101609f10e82a6f8af65f71e2471",
+      "git_blob_sha1": "02a60d5813ea91cb4925f2a59514e174e710cecd"
+    },
+    {
+      "path": "data/lineups/3788776.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3788776.json",
+      "sha256": "6eba2cece2526bfdb9633c3094c216373c1d866d1bc8976bdf7753591e50adbe",
+      "git_blob_sha1": "0f6e6ad37ba57173cd798cb1baa0784c2caf88dc"
+    },
+    {
+      "path": "data/lineups/3794685.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794685.json",
+      "sha256": "0cd67dc8f74f3eabc6cdce4f5f29b9ca48f4c3675508cd8e762f1000755b63d4",
+      "git_blob_sha1": "55b333236d4718f36bd2baeb2f3b20ed9de5d1b6"
+    },
+    {
+      "path": "data/lineups/3794686.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794686.json",
+      "sha256": "a28650c2c88b4a1586292cef5147854c0c297730c9a50e4c7497faf6171069fe",
+      "git_blob_sha1": "3bc0150b5f3609ffff885621d29dd97521807cde"
+    },
+    {
+      "path": "data/lineups/3794687.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794687.json",
+      "sha256": "fc85af85c8128a7b2ba7949edf4b47e57d02ab67bc6c36b4bceb8e158646a5fa",
+      "git_blob_sha1": "ba3dcdc4a347a5371b7a1fec7034a0414f57cc63"
+    },
+    {
+      "path": "data/lineups/3794688.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794688.json",
+      "sha256": "a715654dd61c6078bf519541d12714f2d618c07190a3ef704d3f59b5457baa7b",
+      "git_blob_sha1": "cf836350dba3e5f87b8879edba884f9b820aea71"
+    },
+    {
+      "path": "data/lineups/3794689.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794689.json",
+      "sha256": "9b815dafd749439f28b2cc6c3f42360d64d7b15f13b95f1545ae7d0039e029c3",
+      "git_blob_sha1": "0a013ab96e9b4120131116360b32c161047e3cfd"
+    },
+    {
+      "path": "data/lineups/3794690.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794690.json",
+      "sha256": "9c841020d684619113696619d9fc2c47187b7c8169aa1015a707addcc69e2319",
+      "git_blob_sha1": "33db4601401eb1e5c38adf4714d5d4273913caed"
+    },
+    {
+      "path": "data/lineups/3794691.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794691.json",
+      "sha256": "4c4987f39853ec88f74930a1d21d4834a01bf06511497df0d776d6254fe0839c",
+      "git_blob_sha1": "2ba2dcdd0566982005e6b376a268e8ad5a56752a"
+    },
+    {
+      "path": "data/lineups/3794692.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3794692.json",
+      "sha256": "9318b4d186107f2fff80b975f3260cd159d22c93808c07f201663be04ed2eb14",
+      "git_blob_sha1": "29bdad26e8761ad5f28588e1209462ac1cb30364"
+    },
+    {
+      "path": "data/lineups/3795107.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795107.json",
+      "sha256": "6a88358eafbd7f90122103fdfd3a63d62f11d9fc3790ba3e6629a8f96b61bd33",
+      "git_blob_sha1": "9423401ca83426cd3d9b5c968a07014db8b35c80"
+    },
+    {
+      "path": "data/lineups/3795108.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795108.json",
+      "sha256": "15e7b1f675b7bc14124f07bf418475e46cacb0bafc0ada67cf2dbb5ae58166ba",
+      "git_blob_sha1": "0c2df0feb3e6532f27bdb5484719c50ba1354b79"
+    },
+    {
+      "path": "data/lineups/3795109.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795109.json",
+      "sha256": "41891e2ee823fa598f1ba39f23b3b5d399302cae823712eeeaf0fcad186b3222",
+      "git_blob_sha1": "80f699a85f71a9932c76bb0c2f92abaea9df1ae4"
+    },
+    {
+      "path": "data/lineups/3795187.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795187.json",
+      "sha256": "84d44ff4b9ab2266177a10009ac911b2bc677fdb7a7e945ff74b52f2f2e0db16",
+      "git_blob_sha1": "23f6bb08ed5b66ddaf1199d375f3db27600d2ea8"
+    },
+    {
+      "path": "data/lineups/3795220.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795220.json",
+      "sha256": "01c71d3e822bb16a5f096bcb33984141d81d9eab4888e8f68fec1a4df0ff38f8",
+      "git_blob_sha1": "adb2e6a196e961dc730155fa792b63c79f0eaaa4"
+    },
+    {
+      "path": "data/lineups/3795221.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795221.json",
+      "sha256": "17d37322427a9186bac463911505ba3c4b96ff3372c778bd608e50631e847503",
+      "git_blob_sha1": "877682d0dcec8f5044234961e07e186e3355cfac"
+    },
+    {
+      "path": "data/lineups/3795506.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3795506.json",
+      "sha256": "10877ca887a2c8b4ae0bfe809607e5159b4a42a13cb51e75719ebf05f13ff195",
+      "git_blob_sha1": "0b57f86ef27b926700d2d06369099cf2a9501d87"
+    },
+    {
+      "path": "data/lineups/3857254.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857254.json",
+      "sha256": "c73d80272b5c6019d61570094087bd3c19bcd8d985854754c891ca8f531b7263",
+      "git_blob_sha1": "03c87f098d76a6046ee8508119b51db9539d17dd"
+    },
+    {
+      "path": "data/lineups/3857255.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857255.json",
+      "sha256": "94bf73899cf687532a5568a460217dfdb6d458f7a033d7b083e390375b43a298",
+      "git_blob_sha1": "1cea09e96a5db086f122ea8d536c9acfe107e337"
+    },
+    {
+      "path": "data/lineups/3857256.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857256.json",
+      "sha256": "740babcf7b26703ca516f10a21a26f2ec627e6146e12bb1cd7c57280b8d63577",
+      "git_blob_sha1": "619af4999cc9d675a080f2f3f793e23f25d1b517"
+    },
+    {
+      "path": "data/lineups/3857257.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857257.json",
+      "sha256": "8d775a1c79e14badcd31319035f384ee2496e38205095862c681e0bbe2ce6fa3",
+      "git_blob_sha1": "ff86a2a9027d663f730b10b99c94ea193bfcc169"
+    },
+    {
+      "path": "data/lineups/3857258.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857258.json",
+      "sha256": "ba2a4d055a20248d8a6b8f8c8fa1bc6ee63cb367fb50e9aed1597e3eb1be4056",
+      "git_blob_sha1": "87fa934eaf38161fd2a744c12bafe10056128172"
+    },
+    {
+      "path": "data/lineups/3857259.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857259.json",
+      "sha256": "11f9007707d884c61d32eb90e5a9e74bdea206436da97a0dc8fbc532e75f6271",
+      "git_blob_sha1": "9e43d10e9b01c7fd27db577f382367e422f22753"
+    },
+    {
+      "path": "data/lineups/3857260.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857260.json",
+      "sha256": "eede5e8e3296b459073dde635b6f2bb3398d9bb8ccf8fbaf1375b095bf185972",
+      "git_blob_sha1": "a956d962c342d360c69ff7ffc3ffcfeac66aec3d"
+    },
+    {
+      "path": "data/lineups/3857261.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857261.json",
+      "sha256": "f8032bde2eb0e4342bb6ec2555d2479061a96a3c808da4689b986466d9dbcb4b",
+      "git_blob_sha1": "033e5d8f01daa389cc8f0d8cb60b99201e9c135f"
+    },
+    {
+      "path": "data/lineups/3857262.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857262.json",
+      "sha256": "526603bcd77d113f13378aaa1a87e07d84394eb0f727d3c66aa7d4aa141c7fa7",
+      "git_blob_sha1": "31286b256b899c25c876967c6efd12a06a9ff984"
+    },
+    {
+      "path": "data/lineups/3857263.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857263.json",
+      "sha256": "fbe5d4f0875e9f7c1ebe2dee3aa29f2a21af15bc00229c6d69d8465ae1175a3a",
+      "git_blob_sha1": "a48b8f08b2308a711135f208ad272a02eca92b83"
+    },
+    {
+      "path": "data/lineups/3857264.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857264.json",
+      "sha256": "019fe12e26c26f303ab5b45fd6a7d125bb78f9987bba879430337b63f73fccec",
+      "git_blob_sha1": "1746c20be2f4cd3ca92c724680c9d48296eaf0d8"
+    },
+    {
+      "path": "data/lineups/3857265.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857265.json",
+      "sha256": "a3334435141eacf95800f4b6c6e7454df88bf459d672c53b61bbd1b2d683eabd",
+      "git_blob_sha1": "b4efde751bfa6a9f83045d49e1e44abe728fab9e"
+    },
+    {
+      "path": "data/lineups/3857266.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857266.json",
+      "sha256": "0c6822b2b4625e27e15121af0dc9f488a2d3fa5ab053324422bb3f61d416e15a",
+      "git_blob_sha1": "061c2ae7e7cd53c6d8381ba874770fc0aeaa93a5"
+    },
+    {
+      "path": "data/lineups/3857267.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857267.json",
+      "sha256": "e76125e423c5f699f67efcd071ec486e6ab40cfd851773c993cc27d3e68d300f",
+      "git_blob_sha1": "ee6cbdccd4e7acb21dd5b62c69e9899cf8a989df"
+    },
+    {
+      "path": "data/lineups/3857268.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857268.json",
+      "sha256": "9c1a2c74344433277faec8d412fc4022135fc3c0c8212b7bfb8dc45c381b5112",
+      "git_blob_sha1": "3f77d6fa9f69a5814d4ec97b06a1fbfc1b649c9e"
+    },
+    {
+      "path": "data/lineups/3857269.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857269.json",
+      "sha256": "988327359ef46d64f7a9c33e8724f9b6aa032b78908ff031ab918f76457b3d97",
+      "git_blob_sha1": "2e5ad871fbc41af413795500d41aaa8b0c26f1cb"
+    },
+    {
+      "path": "data/lineups/3857270.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857270.json",
+      "sha256": "bccc5e2d9cf4040914131953c6fe6a6443e2d05f51d618ba9ce86b3720da8c06",
+      "git_blob_sha1": "d86b617d2df2676a72fd00536fe28ddbc4bbb3ec"
+    },
+    {
+      "path": "data/lineups/3857271.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857271.json",
+      "sha256": "6882a76ac38087cd8e3fac61c855ab4a575d5a4cd003ded84dcf078b22d020e0",
+      "git_blob_sha1": "5e119cfae86f45fa68bd87e139c3c4f09cf7105d"
+    },
+    {
+      "path": "data/lineups/3857272.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857272.json",
+      "sha256": "872a6f1150659076851cd12811c57ff57cca2f38f72b395503d79904a1f4a734",
+      "git_blob_sha1": "7ef02443efcde6c7181ab53377ecb534c371a229"
+    },
+    {
+      "path": "data/lineups/3857273.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857273.json",
+      "sha256": "aa82b8fee96364f12fc7818b754a0dfd0cceb40555837d20fc2afa7ba6d44c8f",
+      "git_blob_sha1": "f0d40727d6fddaa481b45902d9ac672017bd91c0"
+    },
+    {
+      "path": "data/lineups/3857274.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857274.json",
+      "sha256": "270dc8f0f1293bdfc2e65f5165d1205915e640411836157d2e36dfb6ff3e6ebb",
+      "git_blob_sha1": "e2c0cbc8fe44584a54164734987fd66a58416d21"
+    },
+    {
+      "path": "data/lineups/3857275.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857275.json",
+      "sha256": "fb26cfef3e2cf9f5da2f5dd5f02eea491342be8560b3b85578ac8339fe688dc1",
+      "git_blob_sha1": "b159b84e0da19ae44e71be732eb703cc1cdba291"
+    },
+    {
+      "path": "data/lineups/3857276.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857276.json",
+      "sha256": "8ee8394d982c81987d8359940489357d409b47a5fa3505ea3a336954566c1344",
+      "git_blob_sha1": "a8039e459f0de876bc53302b9864eb1fe3123f51"
+    },
+    {
+      "path": "data/lineups/3857277.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857277.json",
+      "sha256": "934bb1bc99468ace96048d8afffc2bb251df100a56fbb70e36fad2c787c059a3",
+      "git_blob_sha1": "9f24bd91258b834833539409d1636cbcc5108b3f"
+    },
+    {
+      "path": "data/lineups/3857278.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857278.json",
+      "sha256": "b7ae150a9e9c0ab47f3df65a1b302af42bc4ea1da9b9eaab7b054478ca25a2df",
+      "git_blob_sha1": "d0f07711ed9d46510c7e738aa3a6ba3cad28e276"
+    },
+    {
+      "path": "data/lineups/3857279.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857279.json",
+      "sha256": "db36c09e27bb6b9dd16019349fef4bf10569734f05bd159de7212d207b6724d5",
+      "git_blob_sha1": "319c561e36a80c3f9e71babd3645c0842ce72dc1"
+    },
+    {
+      "path": "data/lineups/3857280.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857280.json",
+      "sha256": "296bc9107a93e9f1a2d46635f3869f650cfff6e09f52cc52a420d2082240ad1d",
+      "git_blob_sha1": "3da041993d09cc0a0a075cf5c42d4beef07e6ee1"
+    },
+    {
+      "path": "data/lineups/3857281.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857281.json",
+      "sha256": "a780eba6a3df0a9637869213f9bb79e801c3e831bfb127c3fec7f7c79aece155",
+      "git_blob_sha1": "86a5bed4ee34d10aa7bed15dae08ec086899841e"
+    },
+    {
+      "path": "data/lineups/3857282.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857282.json",
+      "sha256": "f68de472484973f1180f029ef54cefc64d3f08233ce6d57f85dec39451a3b1b9",
+      "git_blob_sha1": "45168d6379c1fbc98e4b1917822dd08975f80399"
+    },
+    {
+      "path": "data/lineups/3857283.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857283.json",
+      "sha256": "20b2be6e493d62fec4a3297e5483ffd78bb7c4f8eba77bebb3a4a512e87f7f9a",
+      "git_blob_sha1": "97a525cb0a8ec79579b8c6197daf27991633f1d3"
+    },
+    {
+      "path": "data/lineups/3857284.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857284.json",
+      "sha256": "7d30c3a28f49c9abad53f980fa14113572d6dbe938d157b63a71724f1a0ec2aa",
+      "git_blob_sha1": "e00f628e6a2534c496aff12ef7bc75e7aa8337fa"
+    },
+    {
+      "path": "data/lineups/3857285.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857285.json",
+      "sha256": "c5afe75827ffb757fb6c65810eba923a3dd689ee75dd82a0a95b59583db24fbf",
+      "git_blob_sha1": "f28875583526bd86aec4680e857dbeb933a16823"
+    },
+    {
+      "path": "data/lineups/3857286.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857286.json",
+      "sha256": "f6b3ac0825cd7567ef6d36139f455f1890f7e6330908a3c84c88a5a8edb1cedb",
+      "git_blob_sha1": "e2e020cfd59d55d1540b68fa580f043f38cfea52"
+    },
+    {
+      "path": "data/lineups/3857287.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857287.json",
+      "sha256": "696fbe58a4307915a17415b01b8c70ddf98c7cd6717efcdf401fb3e2e1e86692",
+      "git_blob_sha1": "bd6cf26c8a30b86546d23c6c26d19f6caff81fd1"
+    },
+    {
+      "path": "data/lineups/3857288.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857288.json",
+      "sha256": "7833784698ef28d57e3fac7dad5a4822b520e3e4248df69d05b5cbde739d77da",
+      "git_blob_sha1": "ed8ffc45777a68ea910bce4cfacd6f7932a05027"
+    },
+    {
+      "path": "data/lineups/3857289.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857289.json",
+      "sha256": "3e5a9e6a51776a2cede2fa83ce835757b4fbfee6e21ef182f69c56db25f3886e",
+      "git_blob_sha1": "a5d5c7fdde0f2695668b766af7267885197b89f4"
+    },
+    {
+      "path": "data/lineups/3857290.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857290.json",
+      "sha256": "f18e3d0bca2455fc12c31982669036a3ba6059f6a23e4f169552358638a31dd3",
+      "git_blob_sha1": "40299675a32ed39f3ef3141a50d0fccf93111d4a"
+    },
+    {
+      "path": "data/lineups/3857291.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857291.json",
+      "sha256": "f6ccc753755b09e7809a7a67bbd70788d53d69346358ba1aead5335ec515122a",
+      "git_blob_sha1": "e3bf692adeadb2479e15e6a455ba2dc8a2eb21a3"
+    },
+    {
+      "path": "data/lineups/3857292.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857292.json",
+      "sha256": "0d824128d22d24ddf2c6558f974ac87bfd2e3511d2c923c75defe09097f932a8",
+      "git_blob_sha1": "8d059f9b65fe55dbe8da19572369d383ef71b82e"
+    },
+    {
+      "path": "data/lineups/3857293.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857293.json",
+      "sha256": "2d32e5412d50b9b0798619993c1bbefd0e303df577cc95174d27ca8c2a4f7ad1",
+      "git_blob_sha1": "e167915a172384619b5ffb6bb5cdaa3eddcba619"
+    },
+    {
+      "path": "data/lineups/3857294.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857294.json",
+      "sha256": "1ba0f7229aab64a3beb0b77ef45ffda41512c4022fd413fce65a8c1ba63bbd8b",
+      "git_blob_sha1": "8c3a505c96db3c2e74932663aba47737a191d7ff"
+    },
+    {
+      "path": "data/lineups/3857295.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857295.json",
+      "sha256": "1646337466545ab2ff3e7ab895a9f6a2770de4e291685dcef6618c3af8845420",
+      "git_blob_sha1": "35cdd630aa7d48779066f8a209cfa1c8a9ba6a81"
+    },
+    {
+      "path": "data/lineups/3857296.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857296.json",
+      "sha256": "0522956ded02f96307beba2c8ae417ba348c6212c9dee89572687be7c4349aa3",
+      "git_blob_sha1": "ab14b7da79cc358fb592af5d82a1e5eb09263965"
+    },
+    {
+      "path": "data/lineups/3857297.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857297.json",
+      "sha256": "817445ed67e32011d4c280bc7a8ed0b73335e01a6a920abdcef3a9eb863a3b97",
+      "git_blob_sha1": "06fe51ca5066fcdd35f0b40efb8e8f4fd69101ad"
+    },
+    {
+      "path": "data/lineups/3857298.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857298.json",
+      "sha256": "d978be352456ab59a310b9224cb59caea04413e3e64ceeb6e7982c81af23fbe8",
+      "git_blob_sha1": "c43e1b784d0e4aed338b16893028a1e69234273a"
+    },
+    {
+      "path": "data/lineups/3857299.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857299.json",
+      "sha256": "b85ae31c60769b0e48df5e57c4d07d9e33b93fcb2dbb3f67ac56572f2279b0a2",
+      "git_blob_sha1": "bd176c521024bbfd1ff1d7e3f8733598a65580bc"
+    },
+    {
+      "path": "data/lineups/3857300.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857300.json",
+      "sha256": "70ceff291a4b74e8a33d8eb05dc1d4c03ba69f2576a57b43992abdeea2264616",
+      "git_blob_sha1": "e2676c6c7c3c5d6b8d4a7e46d1c9e85b4957fdf7"
+    },
+    {
+      "path": "data/lineups/3857301.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3857301.json",
+      "sha256": "f689ff6a29feae59d432f8af95197e856e14ef0209de7e3a0551b4e7191f334f",
+      "git_blob_sha1": "869f23004fd0384ff6fd73d912d8dc42eadc79ed"
+    },
+    {
+      "path": "data/lineups/3869117.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869117.json",
+      "sha256": "5ff2d065508d7b10fd68b2fe0da4982b7f6d4acaeda4d74d4a4087d5fb71d8c6",
+      "git_blob_sha1": "f69206d2b3c220ef5db6b0eeea3bde43ec4b3ba5"
+    },
+    {
+      "path": "data/lineups/3869118.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869118.json",
+      "sha256": "d9849b6ff9a3789970bda1552d0e8ff93cedd6fceaebc667b0d512a924c8e814",
+      "git_blob_sha1": "1a4e00def8e4de7e25b3caeec69d5c2bb85b37d7"
+    },
+    {
+      "path": "data/lineups/3869151.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869151.json",
+      "sha256": "f23a3848aa58e7c72c7f27825064bfd7242a62b6a7931684cffb9d3cc5a08459",
+      "git_blob_sha1": "2fd6257406df98cdd21cd6bba27a0722e69fb1ca"
+    },
+    {
+      "path": "data/lineups/3869152.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869152.json",
+      "sha256": "3d6dca63c46aee751d2ad794315ed3707500cf34d14b73b18280aef38df9053d",
+      "git_blob_sha1": "a7624bb7a693598c60bf186c3f88e633d37bbc35"
+    },
+    {
+      "path": "data/lineups/3869219.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869219.json",
+      "sha256": "51c7be61c1e39280b63595a7e45e2d93faa027e7a5d1e97c47c3b8c1705b31d8",
+      "git_blob_sha1": "bd0b8752660e8b6ed30ea11e87659826dd0d4f7d"
+    },
+    {
+      "path": "data/lineups/3869220.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869220.json",
+      "sha256": "3cda245c7c3786fbbb83d931d2ba247cde09371142dbc1e54c6aee9e0bf1c6e3",
+      "git_blob_sha1": "9f46e6e2c63de408582109e28452026da08d4530"
+    },
+    {
+      "path": "data/lineups/3869253.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869253.json",
+      "sha256": "e3f4ed56925aa46344679be7606e8f8db9925d039b0a176fc4ad15f45d472497",
+      "git_blob_sha1": "3ee6d320f3899dcf151d8654ad0677d55f3ce5fe"
+    },
+    {
+      "path": "data/lineups/3869254.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869254.json",
+      "sha256": "645de5522e63633e80819168221410a3dd7f06e07527aed17edc70308ae4b7aa",
+      "git_blob_sha1": "3f0263f27d63b4bf6c72a3171ff644546087e194"
+    },
+    {
+      "path": "data/lineups/3869321.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869321.json",
+      "sha256": "c3e75882a4f22945a1843392cfbdf751f4dd171e474ed83e189f1e73037d9d33",
+      "git_blob_sha1": "f48047fe04000362db37741eabfe351ade3657dc"
+    },
+    {
+      "path": "data/lineups/3869354.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869354.json",
+      "sha256": "526af08fd372b2f8530dfdd8e4dd523cf9b2efc9eabd2afb9d710895dda9b828",
+      "git_blob_sha1": "29173833060be546af9fb90c7464148fde7f46d9"
+    },
+    {
+      "path": "data/lineups/3869420.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869420.json",
+      "sha256": "7adac6a5d1afcfe0934bbd05e689eb6f27057ade8e6e332fcbcdfecd4a31f3e0",
+      "git_blob_sha1": "348fd9630d9e6e2a7ed5aa7af26e748462a1dd5c"
+    },
+    {
+      "path": "data/lineups/3869486.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869486.json",
+      "sha256": "78659c3285c14d81ea21598b96958345c51107680de79f28b9359f4f7b8c2490",
+      "git_blob_sha1": "6e56a7c3ef4f933860f9c0909b442d44dc275aba"
+    },
+    {
+      "path": "data/lineups/3869519.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869519.json",
+      "sha256": "887bd2914c6eb9ab37d6ecfa6958c07562a7d69197ade5c6fabbf7228246c5bd",
+      "git_blob_sha1": "cca4bbc4b648788daf9273f72816a689c8c1fd59"
+    },
+    {
+      "path": "data/lineups/3869552.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869552.json",
+      "sha256": "ebacdba884e59e2e373bf7fdcde49d55e777713d2499db465340fd8be2e33706",
+      "git_blob_sha1": "6712dd09399834f0f41e6d5aa47969a4d949f255"
+    },
+    {
+      "path": "data/lineups/3869684.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869684.json",
+      "sha256": "dce1ba242eed15a7585725db6c6de7d338d5a9a2cba3127232a74a6f4353e0ca",
+      "git_blob_sha1": "edd5a7d12425dd3cee4e67ad5eabf37e496ea60c"
+    },
+    {
+      "path": "data/lineups/3869685.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3869685.json",
+      "sha256": "2b00c4cbf027b36ae2ce99f183a0943c649bb5bdcb8324683a8603785beffed5",
+      "git_blob_sha1": "bbc8db50c320d74784b61016ca8c8d3b7edbaa62"
+    },
+    {
+      "path": "data/lineups/3930158.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930158.json",
+      "sha256": "31ed1398a93ff703481bf5b87f423945796667e785eb03f5e3a06441c0a8bf7d",
+      "git_blob_sha1": "09ba70afd3942c08a2c2d1d46befa400d1265e83"
+    },
+    {
+      "path": "data/lineups/3930159.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930159.json",
+      "sha256": "7af2a185c4eff30052175b515b5e657b7939b82b405c8c4e987f1f89fe9e5f77",
+      "git_blob_sha1": "12b24ad3f57f6e9b357c3561574676754839c610"
+    },
+    {
+      "path": "data/lineups/3930160.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930160.json",
+      "sha256": "8251e1dbfffad5d019ac4769cb578e9aa1cd122e947649e3e153a41a74f20c13",
+      "git_blob_sha1": "0ce3a4cf8daf93fdf708c7557b04cd5b99395c99"
+    },
+    {
+      "path": "data/lineups/3930161.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930161.json",
+      "sha256": "a2ae56fdd84d579b0efa52142556329931a33496f0a25f99fc3ebfbeac9da448",
+      "git_blob_sha1": "7532e3054682e11c5f4015404fee66d963cad9de"
+    },
+    {
+      "path": "data/lineups/3930162.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930162.json",
+      "sha256": "fe8e32d98b6ce0e0ce25ac7401713573f0b9506e4b43122d7422e9c6023c280a",
+      "git_blob_sha1": "430067c7c31668d469df8f238e912160ac9e55c2"
+    },
+    {
+      "path": "data/lineups/3930163.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930163.json",
+      "sha256": "67071468e36d08da99ecb3f9e2cf158ef3e4b0e9f85b130870255d2f6f840172",
+      "git_blob_sha1": "29ad58918a4b1301a56af9ed258aa68ddb048717"
+    },
+    {
+      "path": "data/lineups/3930164.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930164.json",
+      "sha256": "3c4063c282496b59e018f296eb39bc7272092c912865cc0cea0a6bc074d391c0",
+      "git_blob_sha1": "48b462c94c5da2e1864d337b2fd80dac1336e98f"
+    },
+    {
+      "path": "data/lineups/3930165.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930165.json",
+      "sha256": "7f4d1bcaadddf14c23cd482f5d49c3b80480af9eb14823e04d984f62545eacb0",
+      "git_blob_sha1": "d8c211b03432d78cbe61ff23921cef38cef8c238"
+    },
+    {
+      "path": "data/lineups/3930166.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930166.json",
+      "sha256": "728b1bc41eecd3ae8773b923b3cb6c371345d776c1e12a9ef6f969c41587ee82",
+      "git_blob_sha1": "77af01ef25586cb7998aeadbb65f95811a1c3b15"
+    },
+    {
+      "path": "data/lineups/3930167.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930167.json",
+      "sha256": "9f1774f30df02e4d94bdf590ab78f91a5ecd17a1ba7e98f5bbbe283a80f0771f",
+      "git_blob_sha1": "3d924a979d7a47c6076dc4ba0e349568b3fe5afc"
+    },
+    {
+      "path": "data/lineups/3930168.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930168.json",
+      "sha256": "84e9cf4b0fc3fe62ab44b0f1c379385ec58afca77d0e7d7b24e7060f483c37c0",
+      "git_blob_sha1": "f680f18f6ca8ed70a1ca1d4ac407af9541c97f13"
+    },
+    {
+      "path": "data/lineups/3930169.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930169.json",
+      "sha256": "4ddb08f1c966937f11f0dab59af59d58d6d6be065c3fbd6abc025e27f8e74814",
+      "git_blob_sha1": "0afaf7d2656007e7812d33fa0a87a2e8f5a29a16"
+    },
+    {
+      "path": "data/lineups/3930170.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930170.json",
+      "sha256": "3c2f0d606323e8c20f733aad053e2c97ca724e6e4f1636a73d30b98be6620ddb",
+      "git_blob_sha1": "a5fa6287d7f990a0a8bdf23760f4213babb6125c"
+    },
+    {
+      "path": "data/lineups/3930171.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930171.json",
+      "sha256": "a62b14be292ce67e3f051a83f2415bd6e3159543b76d377296847d1ad86d86b4",
+      "git_blob_sha1": "0cf8af5a3b6fd895a71d0c0cd3170ae12b552352"
+    },
+    {
+      "path": "data/lineups/3930172.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930172.json",
+      "sha256": "1c5d8a27c9e6286bd200e456fa29e9a52fa358a42c7fa84cef1699f251bb6064",
+      "git_blob_sha1": "952e04f54cfd8a9c9965112825762ebe4394dfc7"
+    },
+    {
+      "path": "data/lineups/3930173.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930173.json",
+      "sha256": "932d444ef50b92af5899ea16a5a10b3c442002fc819305cd4d5c54a0f4283c85",
+      "git_blob_sha1": "2e2bbd4873dc67d64cafc9675333a6e7d45b1330"
+    },
+    {
+      "path": "data/lineups/3930174.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930174.json",
+      "sha256": "a3a9100cf662569c842adb392a471a0b7efa4c2c9e67d335a9dc5e6499f562f5",
+      "git_blob_sha1": "4b1dc9cd5c15edc56b56c486a412b5d819754c97"
+    },
+    {
+      "path": "data/lineups/3930175.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930175.json",
+      "sha256": "535be8a887d565c1193ca460a244e571c45d1b315470cb1d63742a0bd6c6b23d",
+      "git_blob_sha1": "96f9c03c9c428a8aea96517d1e3d05b2cdbfb165"
+    },
+    {
+      "path": "data/lineups/3930176.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930176.json",
+      "sha256": "bfd81b69d5ea5859992807e9bc005b2529cae31f898ffefd64397d5992ce3d8a",
+      "git_blob_sha1": "5b78a7f75c49743bf50f5c22a3a7151582e04807"
+    },
+    {
+      "path": "data/lineups/3930177.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930177.json",
+      "sha256": "8c119750562629f9c5d1b8abd82f4dd5944875b25ce0d5a1ba5fd70f7203c016",
+      "git_blob_sha1": "56be2f47c4dd1961ed25fb3b8244c53964e433cc"
+    },
+    {
+      "path": "data/lineups/3930178.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930178.json",
+      "sha256": "4b5cb43fbf79a3ec1e81092e8e5e62b423aa13dff001481c46ffa77570033ffd",
+      "git_blob_sha1": "b6ab54ee96ea8bad54766cdf90801c6884949c95"
+    },
+    {
+      "path": "data/lineups/3930179.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930179.json",
+      "sha256": "4f9e385a01b6257229b7e14453b8da00390b8e66b3cb009b371eaa3de91e2f32",
+      "git_blob_sha1": "502f4577c42caad0a25243ca68e686ae0d4f364d"
+    },
+    {
+      "path": "data/lineups/3930180.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930180.json",
+      "sha256": "09c76122493be9fb397a155bd6ba2be19e1dba5b3de40bd44efa1fcaeb6e3a1f",
+      "git_blob_sha1": "c0cf29f6b45cb1b561f2e5c7257f256de9463dba"
+    },
+    {
+      "path": "data/lineups/3930181.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930181.json",
+      "sha256": "9fe7148a503967ea996d7b792391516b3b9c6a4946af791bead30af2c80e9852",
+      "git_blob_sha1": "8e3fcc81f69db86c1296335a58996588e5743b3b"
+    },
+    {
+      "path": "data/lineups/3930182.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930182.json",
+      "sha256": "b3181d5b6f49e5ca1d1ecf641bbe5d7a594f99e2fdf447a46d71037bd2911787",
+      "git_blob_sha1": "ee74d57f4726446bfa761410d8bf20482d8e3e1c"
+    },
+    {
+      "path": "data/lineups/3930183.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930183.json",
+      "sha256": "1e05b30d53c8c87bc2df6743a553dfa8eb2f6629c1eb0bb556b1a87ab2f1cb00",
+      "git_blob_sha1": "966b05849f5053683860e980cba6f64bd624b4c9"
+    },
+    {
+      "path": "data/lineups/3930184.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3930184.json",
+      "sha256": "76dc01f5ff72f6a333108c8cdbdad6108c71720910483947a91857c5b7c93fdc",
+      "git_blob_sha1": "44069c8d9763f9a4359cddd36d55e7fa879c141f"
+    },
+    {
+      "path": "data/lineups/3938637.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938637.json",
+      "sha256": "5f0be18b81fd03a1875d7c7a5b8779573c3df62406b0bbf4bfeeb4bd06761c59",
+      "git_blob_sha1": "a72ced5e7af427f4f8eeeeffc6eb98afeadc455f"
+    },
+    {
+      "path": "data/lineups/3938638.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938638.json",
+      "sha256": "c48012616b9d1057997ee7bceaff24d7d712de54e951c9d4bc2e01d0e5f16554",
+      "git_blob_sha1": "88cf11642b8a3a86a83d841a7108aa2606b55403"
+    },
+    {
+      "path": "data/lineups/3938639.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938639.json",
+      "sha256": "cb17f4feb72143509e1037862a228314d98ebae5841fb4a46c0858a56949b234",
+      "git_blob_sha1": "e041a17178c9870f30ad161d9585b43aa681b63e"
+    },
+    {
+      "path": "data/lineups/3938640.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938640.json",
+      "sha256": "946822eecde4116d2aadc3703f0cc32a554a5223fe594247eba5ef5f17398706",
+      "git_blob_sha1": "d39d0df84cea468a888f29a513f05219c8d078cd"
+    },
+    {
+      "path": "data/lineups/3938641.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938641.json",
+      "sha256": "bb185bdb1cae4c116ddcf214e3222fead3b6136b9fe90fa274b6bd1ddd88b552",
+      "git_blob_sha1": "e172c9837d03f7054415bfba3979e1c8b03265ad"
+    },
+    {
+      "path": "data/lineups/3938642.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938642.json",
+      "sha256": "535d0ab6aea1b304df85556e99f3271e85f4049d6beb25f2188a7020f9af4c9d",
+      "git_blob_sha1": "cafb6de7bc0479b5002689480a5953dbdeb30df5"
+    },
+    {
+      "path": "data/lineups/3938643.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938643.json",
+      "sha256": "ccfedbeb446d3607bdc91764c86a51347682573cf97b6487ab8b146057e1fac1",
+      "git_blob_sha1": "a86194f400e12d0337839cfb238f27a9d25383fa"
+    },
+    {
+      "path": "data/lineups/3938644.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938644.json",
+      "sha256": "a4cd9ea08ee48273701955e6b562d0268b389efc0a61fdad2aa20634b3bd7105",
+      "git_blob_sha1": "1446081140ad9459a98c7d182abfb78ed75d0d1c"
+    },
+    {
+      "path": "data/lineups/3938645.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3938645.json",
+      "sha256": "f619cfeabce80c248c9b024633f0112fe4ee2d0a2125e837a52bd861778ffcc0",
+      "git_blob_sha1": "224fe8941ab12719e31d81404ef24dc4d408b88b"
+    },
+    {
+      "path": "data/lineups/3940878.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3940878.json",
+      "sha256": "d379cfa4313f4ed6d073548847dd831039b6a92e7d6318c8cae877aa41e2c59b",
+      "git_blob_sha1": "6489d1fc95a0153a53f9531794fbd7eeb67e0186"
+    },
+    {
+      "path": "data/lineups/3940983.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3940983.json",
+      "sha256": "12f16fa6196801b6eb2c8d08de6d980b571f1763fc12cc207c84ba06678a8f12",
+      "git_blob_sha1": "d2e481c927407a68fc1c575f4bcd96d2e32c0059"
+    },
+    {
+      "path": "data/lineups/3941017.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941017.json",
+      "sha256": "1628194734debf09509593f45a43c4704e99b3161d0b22fa5b758b05834b62a4",
+      "git_blob_sha1": "bebc3b1ae6365fdc716b24cee00632be28ee416a"
+    },
+    {
+      "path": "data/lineups/3941018.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941018.json",
+      "sha256": "501e1ebf76e9fc76e34f52b93372ee92ee48529fce37222df75d79b75108b0d2",
+      "git_blob_sha1": "fc2c49bf8682ded22af93ec665bf9e9a9df46d78"
+    },
+    {
+      "path": "data/lineups/3941019.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941019.json",
+      "sha256": "19e89f3aa313c45d08b9e147bb277c6e384400ed5618e2a5105699c7194a06b4",
+      "git_blob_sha1": "c39e03182aae7a0013bd0206bbeb0ceacc5f2b18"
+    },
+    {
+      "path": "data/lineups/3941020.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941020.json",
+      "sha256": "9fd22fa251f5e566d0591a64b133e18d38935f60c1553c605196affbb13f3f13",
+      "git_blob_sha1": "94a659fc300f61d0808cc5d02b90896ecda86fca"
+    },
+    {
+      "path": "data/lineups/3941021.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941021.json",
+      "sha256": "2730a67e407c830bbbb02556016a447446520eb74b025715618a0754073635a1",
+      "git_blob_sha1": "4df5220337551f0ae875a6bc5ef76d924363e303"
+    },
+    {
+      "path": "data/lineups/3941022.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3941022.json",
+      "sha256": "59451ba2c258912c466a43983a0422868eb287fc12defaa05daac2753382c2c4",
+      "git_blob_sha1": "d9b7b1a7d1b58779e098a6ca51e017d29c7296e7"
+    },
+    {
+      "path": "data/lineups/3942226.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942226.json",
+      "sha256": "ad20455a175e9a6c76212807a7cc710396b56dac2a809576a6df4db41371240c",
+      "git_blob_sha1": "523009f39334a37085782fca03dcb7373af8abab"
+    },
+    {
+      "path": "data/lineups/3942227.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942227.json",
+      "sha256": "ecf96ceda3569c37e8b2a423664a180bb334f03e935e512916f360d427c18555",
+      "git_blob_sha1": "56b2ba47d6fc9bf303543af5a77e5f5a4fee9fd6"
+    },
+    {
+      "path": "data/lineups/3942349.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942349.json",
+      "sha256": "73551aee0bac6659cc5b6323c9b229a06ce43db744ea4a58e729908540323c54",
+      "git_blob_sha1": "1e2d463f660c1bfa848f5926d855035f0a3fc71d"
+    },
+    {
+      "path": "data/lineups/3942382.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942382.json",
+      "sha256": "f3ee7bc24909b1dbe0c7ddab8c3ab958ba25513afab51717bb712bece75897dd",
+      "git_blob_sha1": "8bdc0d280873db4ca88bf7e123e37647e31e12ad"
+    },
+    {
+      "path": "data/lineups/3942752.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942752.json",
+      "sha256": "7356373c020bd0d6130a0145b9195757b543460f93adf6ef425fb2d135672748",
+      "git_blob_sha1": "4ebeefa7bca2ef8e6372ea09a9390a99fce1a193"
+    },
+    {
+      "path": "data/lineups/3942819.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3942819.json",
+      "sha256": "52883db390269abc342ec01f84bbbc4570814693ba48ca20238b50a9f3535b1c",
+      "git_blob_sha1": "497d444121092d665bc37cb61560232976b36e3f"
+    },
+    {
+      "path": "data/lineups/3943043.json",
+      "url": "https://raw.githubusercontent.com/hudl/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/lineups/3943043.json",
+      "sha256": "87c60cf6326b718cc419b18620980d1df88ee8499c2301e7124dbc86ec610603",
+      "git_blob_sha1": "53d50cd87b5d9fe84b5b29a5da2857c448800510"
+    }
+  ],
+  "limitations": [
+    "Player overlap is roster interval presence, not verified event-level history or minutes.",
+    "Open-ended intervals require match-end and stoppage-time reconciliation; minutes and identity at each event remain unvalidated.",
+    "Test outcome rule excludes own-goal and ambiguous possessions, so this is not a final label definition.",
+    "The 2024 test period was inspected during feasibility; it is not an untouched final test set.",
+    "No 360 actor identities are inferred, and 360 frame quality was not examined."
+  ]
+}

@@ -2,7 +2,7 @@
 
 ## Status and dependency
 
-Phase 9 is a planned research extension. It can begin after the Phase 8 evidence package, hosted deployment, README, and portfolio draft are ready. The final Phase 8 screen recording and release audit are deferred until after Phase 9; this extension does not change the verified claims of the existing release.
+Steps 1–2 are complete: the [data-feasibility audit](phase9_feasibility.md) records a no-go for a promoted player-specific goal model on the current World Cup data alone, and the [prediction and evaluation plan](phase9_evaluation_plan.md) defines the next data and evidence gates. Step 3 has an [exploratory context-only baseline](phase9_context_baseline.md), and Step 4 has [exploratory player-history snapshots](phase9_player_history.md); neither meets the release gate. The [expanded-scope audit](phase9_expanded_scope.md) also found its proposed international test period below the goal-count gate. The later [mixed-scope audit](phase9_mixed_scope_audit.md) and [player-event coverage audit](phase9_expanded_history_coverage.md) show that pooled goal counts improve but historical player coverage and 360 evidence remain limited. Step 5 includes an [exploratory prototype](phase9_skill_prototype.md) and [matched comparison](phase9_matched_comparison.md), but remains incomplete for release: no player-skill gain has been independently validated. Receiving and validated progression estimates remain open. The final Phase 8 screen recording and release audit remain deferred; this extension does not change the verified claims of the existing release.
 
 ## Objective
 
@@ -10,9 +10,11 @@ Test whether training-only player skill estimates improve calibrated predictions
 
 The first comparison is:
 
-1. the existing context-only xPass/xT decision model;
-2. the same model with shrinkage-based passer, receiver, progression, and finishing estimates; and
-3. team/position priors where a candidate player's identity is unavailable.
+1. a constant-rate baseline and a new context-only possession-goal model;
+2. a matched model with leakage-safe passer history, adding other player skills only when identity is available at prediction time; and
+3. documented team/position or global priors where the relevant identity is unavailable.
+
+The current xPass/xT system is a separate benchmark for completion and positional threat, not a calibrated goal-probability baseline. Candidate-specific counterfactual comparisons need a separate estimand and validation.
 
 ## Identity boundary
 
